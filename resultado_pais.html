@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-br">
+<html lang="pt-BR">
 
 <head>
     <title>
@@ -9,12 +9,12 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-    <link rel="shortcut icon" href="images/favicon.svg" type="image/x-icon">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 
 
     <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
-        integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css"
+        integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">
 
     <!--Animate CSS import-->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.0.0/animate.min.css" />
@@ -39,48 +39,22 @@
 </head>
 
 
-<body data-spy="scroll" data-target="#menu" data-offset="0">
+<body>
 
-    <nav id="menu" class="navbar navbar-expand-md navbar-light bg-light justify-content-start fixed-top">
-        <a class="navbar-brand pl-5" href="index.html">
-            <img src="images/logoLetras.png" width="20%" height="auto" alt="CLAT" loading="lazy">
-        </a>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
-        <!--
-        <button class="navbar-toggler hidden-lg-up" type="button" data-toggle="collapse" data-target="#collapsibleNavId"
-            aria-controls="collapsibleNavId" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
+    <header>
+        <nav class="navbar navbar-light bg-light fixed-top" aria-label="Principal">
+            <a class="navbar-brand pl-lg-5" href="index.html">
+                <img src="images/logoLetras.png" class="marca" width="158" height="48" alt="CLAT, página inicial">
+            </a>
+            <a class="voltar-topo btn btn-success" href="index.html#pesquisa">Voltar</a>
+        </nav>
+    </header>
 
-
-        <div class="collapse navbar-collapse" id="collapsibleNavId">
-            <ul class="navbar-nav ml-auto">
-                <li class="nav-item">
-                    <a class="nav-link" href="index.html#sobre">Sobre</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="index.html#equipe">Equipe</a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link" href="index.html#pesquisa">Pesquisa com usuários</a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link" href="index.html#publicacoes">Publicações</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="index.html#contato">Contato</a>
-                </li>
-
-            </ul>
-
-        </div>
-    -->
-    </nav>
+    <main id="conteudo" tabindex="-1">
 
     <div class="container">
-        <a href="index.html" class="btn btn-success float-right">Voltar</a>
 
         <div class="row">
             <div class="col">
@@ -104,12 +78,12 @@
                     residentes na região centro-oeste, aproximadamente 69% do total de respondentes. </p>
                 <p> Como a Universidade Federal de Goiás é localizada na região centro-oeste, acreditamos que a
                     divulgação, embora on-line, tenha sido mais intensa entre os grupos de pais e responsáveis dessa
-                    região.
+                    região.</p>
 
             </div>
             <div class="col-md-12 col-lg-8 col-xl-6">
                 <img src="images/mapa_brasil.svg" class="img-fluid animate__animated animate__fadeIn"
-                    alt="mapa do Brasil">
+                    alt="Mapa do Brasil com a participação por região: Centro-Oeste 69%, Sudeste 13%, Sul 12%, Nordeste 5% e Norte 1%.">
                 <div class="rounded-circle circle animate__animated animate__zoomInDown" id="norte"><span
                         class="text_circle_black">1%</span></div>
                 <div class="rounded-circle circle animate__animated animate__zoomInDown " id="nordeste"><span
@@ -332,7 +306,7 @@
 
 
         <div class="row espaco fundo__claro">
-            <d class="row">
+            <div class="row">
                 <div class="col-xs-12 col-md-4 col-lg-3">
                     <blockquote class="example-twitter">
                         <p>Estou gostando. Mas a escola presencial é essencial.</p>
@@ -445,7 +419,17 @@
     </div>
 
     </div>
+        <p class="container"><a class="voltar" href="index.html#pesquisa">Voltar à página inicial</a></p>
+    </main>
 
+    <footer class="font-small footer bg-light">
+        <div class="footer-copyright text-center py-3">© 2019–2026 PixelLab • CLAT
+            <br>
+            <a href="privacidade.html">Política de Privacidade</a> •
+            <a href="exclusao-de-dados.html">Excluir conta e dados</a> •
+            <a href="mailto:clat.suporte@gmail.com">clat.suporte@gmail.com</a>
+        </div>
+    </footer>
 
     <script src="https://unpkg.com/popper.js@1"></script>
     <script src="https://unpkg.com/tippy.js@5"></script>
@@ -492,19 +476,8 @@
 
 
     <script src="js/graficos_pais.js"></script>
+    <script src="js/graficos_acessivel.js"></script>
 
-
-    <!-- Optional JavaScript -->
-    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
-    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
-        integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
-        crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"
-        integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1"
-        crossorigin="anonymous"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"
-        integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM"
-        crossorigin="anonymous"></script>
 </body>
 
 </html>

@@ -1,0 +1,32 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-04T03:22:44.408Z",
+        "reason": "Claude: sections are full-bleed tinted bands; Bootstrap .container inside gives 15px+ inset, verified in 390px and 1440px renders"
+      },
+      {
+        "rule": "overused-font",
+        "value": "roboto",
+        "createdAt": "2026-12-04T03:22:44.530Z",
+        "reason": "Claude: Roboto is the site's incumbent brand body font, kept in a refinement pass"
+      },
+      {
+        "rule": "border-accent-on-rounded",
+        "value": "*",
+        "files": [
+          "css/estilo.css"
+        ],
+        "createdAt": "2026-12-04T03:34:25.861Z",
+        "reason": "Claude: only hit is the language-toggle underline restored from the original design; element has border-radius 0"
+      }
+    ]
+  }
+}

@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Roboto:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto:wght@400;700&display=swap");
 body {
   padding-top: 100px;
   font-family: "Roboto", sans-serif;
@@ -13,24 +13,67 @@ body {
 "#0277bd"- AZUL,
 "#4b4b4b - CINZA"]*/
 a {
-  color: #0277bd;
+  color: #01579b;
 }
 
 a:hover {
-  color: #ef6c00;
+  color: #a94a00;
 }
 
-.menu {
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #0277bd;
+  outline-offset: 2px;
+}
+
+.menu,
+#menu .nav-link {
   color: #4b4b4b !important;
 }
 
 section {
   margin: 2em;
   padding-top: 2em;
+  scroll-margin-top: 90px;
 }
 
 .listas {
   list-style-type: none;
+}
+
+/* Animations follow the visitor's reduced-motion setting. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ---------- Skip link ---------- */
+.pular {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 2000;
+  padding: 0.6rem 1rem;
+  background: #01579b;
+  color: #fff;
+  font-weight: 700;
+  border-radius: 6px;
+}
+
+.pular:focus,
+.pular:hover {
+  top: 1rem;
+  color: #fff;
+}
+
+main:focus {
+  outline: none;
 }
 
 /*Small devices (landscape phones, 576px and up)*/
@@ -51,22 +94,14 @@ section {
   }
 }
 
-.texto__principal {
-  font-size: 1.2em;
+#inicio {
+  padding-top: 0;
 }
 
-/*
-@media (min-width: 576px) and (max-width: 767.98px) {
-    .navbar .navbar-nav {
-        display: inline-block;
-        float: none;
-        vertical-align: top;
-    }
-    .navbar .navbar-collapse {
-        text-align: center;
-        margin: 2em;
-    }
-}*/
+.texto__principal {
+  font-size: 1.2em;
+  padding: 0 1.5rem;
+}
 
 .areasColor {
   padding-top: 5em;
@@ -74,8 +109,7 @@ section {
 }
 
 #sobre {
-  background-color: #ef6c00; /*#1b8406;*/
-  /*font-family: 'Poppins', sans-serif;*/
+  background-color: #ef6c00;
 }
 
 #menu a {
@@ -86,33 +120,60 @@ section {
   padding-left: 1em;
 }
 
-#menu li a:hover {
+#menu li a:hover,
+#menu li a.active {
   border-bottom: 3px solid #e0114f;
-  color: #ef6c00 !important;
+  color: #a94a00 !important;
 }
 
-#menu a:not([href]):not([tabindex]) {
-  color: inherit;
-  text-decoration: none;
+.marca {
+  height: 48px;
+  width: auto;
 }
 
-#menu a:not([href]):not([tabindex]):hover,
-a:not([href]):not([tabindex]):focus {
-  color: inherit;
-  text-decoration: none;
+@media (max-width: 575.98px) {
+  .marca {
+    height: 36px;
+  }
 }
 
-#menu a:not([href]):not([tabindex]):focus {
-  outline: 0;
+/* ---------- Language buttons (end of the menu, set apart) ---------- */
+.idiomas {
+  display: flex;
+  align-items: center;
+  margin-left: 2rem;
+  padding-left: 1.25rem;
+  border-left: 1px solid #c8c8c8;
+}
+
+.idiomas .btn {
+  font-size: 0.95rem;
+  color: #4b4b4b;
+  padding: 0.25rem 0.5rem;
+  border-bottom: 3px solid transparent;
+  border-radius: 0;
+}
+
+.idiomas .btn[aria-pressed="true"] {
+  border-bottom-color: #0277bd;
+  font-weight: 700;
+}
+
+@media (max-width: 991.98px) {
+  .idiomas {
+    justify-content: center;
+    margin: 0.5rem 0 0;
+    padding: 0.75rem 0 0;
+    border-left: 0;
+    border-top: 1px solid #c8c8c8;
+  }
 }
 
 .titulo {
-  color: #0277bd;
+  color: #01579b;
 }
 
 .footer {
-  /*background-color: #2EA1B7;
-    color:white;*/
   font-family: "Poppins", sans-serif;
   font-weight: 600;
 }
@@ -124,11 +185,13 @@ a:not([href]):not([tabindex]):focus {
 }
 
 .texto-clat {
-  color: #0277bd;
+  color: #01579b;
   letter-spacing: 0.2em;
+  font-weight: 400;
 }
 
-h1 {
+h1,
+.h1 {
   font-family: "Poppins", sans-serif;
   font-weight: 600;
   line-height: 1.5em;
@@ -178,8 +241,14 @@ h6 {
   padding-bottom: 1em;
 }
 
+.areaBranca p,
+.areaBranca li,
+#aplicativos p {
+  max-width: 70ch;
+}
+
 .laranja {
-  color: #ef6c00;
+  color: #a94a00;
 }
 
 .titulos__grafico_descricao {
@@ -187,7 +256,6 @@ h6 {
 }
 
 .titulos__grafico_pergunta {
-  /*font-size: 1.5em;*/
   font-weight: 600;
   margin-top: 2em;
 }
@@ -227,12 +295,6 @@ h6 {
   width: 100%;
 }
 
-.imagem__card {
-  max-height: 200px;
-  width: auto;
-  margin-top: 1em;
-}
-
 .post {
   max-width: 600px;
 }
@@ -249,17 +311,261 @@ h6 {
   margin-bottom: 0;
 }
 
-.titulo__card {
-  font-size: 1em;
-}
-
 .azul {
   color: #0277bd;
 }
 
 .fundo__azul {
-  background-color: #0277bd;
+  background-color: #01579b;
   font-size: 1.2em;
   color: white;
   font-weight: 600;
+}
+
+.fundo__azul:hover,
+.fundo__azul:focus {
+  background-color: #01406f;
+  color: white;
+}
+
+/* ---------- App download cards in the opening ---------- */
+.lojas {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.5em 0 1em;
+  max-width: 560px;
+}
+
+.app-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 1.25rem 1rem 0.75rem;
+  background: #fff;
+  border: 1px solid #e2e2e2;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.app-card__icone {
+  width: 72px;
+  height: 72px;
+  border-radius: 18px;
+}
+
+.app-card__nome {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 1.25rem;
+  margin: 0.6rem 0 0.15rem;
+  color: #333;
+}
+
+.app-card__publico {
+  font-size: 0.9rem;
+  line-height: 1.35;
+  margin: 0 0 0.5rem;
+  min-height: 2.7em;
+}
+
+.app-card__loja {
+  display: block;
+  margin-top: auto;
+}
+
+.app-card__loja img {
+  width: 180px;
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 575.98px) {
+  .lojas {
+    gap: 0.6rem;
+  }
+
+  .app-card {
+    padding: 1rem 0.5rem 0.5rem;
+  }
+
+  .app-card__icone {
+    width: 56px;
+    height: 56px;
+    border-radius: 14px;
+  }
+
+  .app-card__publico {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 339.98px) {
+  .lojas {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- Videos ---------- */
+.video {
+  position: relative;
+  width: 100%;
+  max-width: 560px;
+  aspect-ratio: 16 / 9;
+  margin: 2em auto;
+}
+
+.video iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* Cover for a video that cannot be embedded: opens it on YouTube. */
+.video-capa {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 1.5rem;
+  text-align: center;
+  color: #fff;
+  background: radial-gradient(circle at 30% 20%, #0277bd, #01579b 55%, #013a66);
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.video-capa:hover,
+.video-capa:focus {
+  color: #fff;
+  text-decoration: none;
+}
+
+.video-capa__play {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  margin-bottom: 0.5rem;
+  border-radius: 50%;
+  background: #fff;
+  color: #01579b;
+  font-size: 1.6rem;
+  transition: transform 0.2s ease-out;
+}
+
+.video-capa:hover .video-capa__play,
+.video-capa:focus .video-capa__play {
+  transform: scale(1.08);
+}
+
+.video-capa__titulo {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 1.5rem;
+}
+
+.video-capa__info {
+  font-size: 0.95rem;
+}
+
+.video-capa__acao {
+  margin-top: 0.5rem;
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-decoration: underline;
+}
+
+.legenda-video {
+  text-align: center;
+  font-size: 0.9em;
+  margin-top: -1em;
+}
+
+/* ---------- References ---------- */
+.listas li {
+  margin-bottom: 1.5em;
+  overflow-wrap: anywhere;
+}
+
+/* ---------- Press ---------- */
+.noticias {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem 2.5rem;
+}
+
+.noticia {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.noticia img {
+  flex: 0 0 auto;
+  width: 96px;
+  height: 72px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #dee2e6;
+}
+
+.noticia__fonte {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #156a05;
+  margin: 0 0 0.2rem;
+}
+
+.noticia__titulo {
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* ---------- Contact ---------- */
+.formulario label {
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.formulario .nota {
+  font-size: 0.9rem;
+  margin-top: 1em;
+  margin-bottom: 0;
+}
+
+/* ---------- Result pages (resultado_*.html) ---------- */
+.voltar-topo {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-left: auto;
+}
+
+.voltar {
+  display: inline-block;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  margin: 1.5rem 0;
+}
+
+/* Result pages: "Voltar" keeps the original green button, darkened for contrast (6.8:1). */
+.btn-success {
+  color: #fff;
+  background-color: #156a05;
+  border-color: #156a05;
+}
+
+.btn-success:hover,
+.btn-success:focus {
+  color: #fff;
+  background-color: #0f4f03;
+  border-color: #0f4f03;
 }

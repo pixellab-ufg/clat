@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
     <title>
@@ -9,12 +9,12 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-    <link rel="shortcut icon" href="images/favicon.svg" type="image/x-icon">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 
 
     <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
-        integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css"
+        integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">
 
     <!--Animate CSS import-->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.0.0/animate.min.css" />
@@ -38,7 +38,6 @@
     <!-- nuvem de palavas -->
 
 
-    <script src="https://code.jquery.com/jquery-latest.min.js"></script>
     <script src="https://cdn.anychart.com/releases/v8/js/anychart-base.min.js"></script>
     <script src="https://cdn.anychart.com/releases/v8/js/anychart-ui.min.js"></script>
     <script src="https://cdn.anychart.com/releases/v8/js/anychart-exports.min.js"></script>
@@ -49,43 +48,20 @@
 
 </head>
 
-<body data-spy="scroll" data-target="#menu" data-offset="0">
+<body>
 
-    <nav id="menu" class="navbar navbar-expand-md navbar-light bg-light justify-content-end fixed-top">
-        <a class="navbar-brand pl-5" href="index.html">
-            <img src="images/logoLetras.png" width="20%" height="auto" alt="CLAT" loading="lazy">
-        </a>
-        <button class="navbar-toggler hidden-lg-up" type="button" data-toggle="collapse" data-target="#collapsibleNavId"
-            aria-controls="collapsibleNavId" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
+    <header>
+        <nav class="navbar navbar-light bg-light fixed-top" aria-label="Principal">
+            <a class="navbar-brand pl-lg-5" href="index.html">
+                <img src="images/logoLetras.png" class="marca" width="158" height="48" alt="CLAT, página inicial">
+            </a>
+            <a class="voltar-topo btn btn-success" href="index.html#pesquisa">Voltar</a>
+        </nav>
+    </header>
 
-        <div class="collapse navbar-collapse" id="collapsibleNavId">
-            <ul class="navbar-nav ml-auto">
-                <li class="nav-item">
-                    <a class="nav-link" href="index.html#sobre">Sobre</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="index.html#equipe">Equipe</a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link" href="index.html#pesquisa">Pesquisa com usuários</a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link" href="index.html#publicacoes">Publicações</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="index.html#contato">Contato</a>
-                </li>
-
-            </ul>
-
-        </div>
-    </nav>
-    </div>
+    <main id="conteudo" tabindex="-1">
 
 
     <div class="container">
@@ -138,7 +114,7 @@
 
             <div class="col-md-12 col-lg-8 col-xl-6" id="mapa">
                 <img src="images/mapa_brasil.svg" class="img-fluid animate__animated animate__fadeIn"
-                    alt="mapa do Brasil">
+                    alt="Mapa do Brasil com a participação por região: Centro-Oeste 30%, Sudeste 30%, Sul 22%, Nordeste 12% e Norte 6%.">
                 <div class="rounded-circle circle animate__animated animate__zoomInDown" id="nortep"><span
                         class="text_circle_black">6%</span></div>
                 <div class="rounded-circle circle animate__animated animate__zoomInDown " id="nordestep"><span
@@ -206,7 +182,7 @@
                 <p class="titulos__grafico_descricao">Ditados de palavras</p>
                 <p> Perguntamos para os profissionais se eles aplicavam ditados de palavras para as crianças. A maioria,
                     cerca de 83% dos participantes, respondeu que sim. Aproximadamente 17% deles indicaram que não
-                    aplicam esse tipo de atividade.
+                    aplicam esse tipo de atividade.</p>
             </div>
             <div class="col-md-12 col-lg-8">
                 <br>
@@ -279,7 +255,7 @@
                 <p class="titulos__grafico_pergunta">O que você considera mais importante observar durante a sessão de
                     ditado com a criança?</p>
                 <br>
-                <div id="container" class="nuvemPalavras"></div>
+                <div id="container" class="nuvemPalavras" role="img" aria-label="Nuvem de palavras com as respostas mais citadas. O texto a seguir resume o resultado."></div>
                 <p>As respostas dos profissionais foram diversas, como é possível ver na nuvem de palavras acima. No
                     entanto, destacamos que a maioria descreve o quanto é importante observar quais letras foram
                     escolhidas, a quantidade de letras usadas, o som que elas percebem (consciência fonológica) e a
@@ -299,7 +275,7 @@
                 </p>
 
                 <p class="titulos__grafico_pergunta">Como você avalia a escrita das crianças?</p>
-                <div id="avaliacaoEscrita" class="nuvemPalavras"></div>
+                <div id="avaliacaoEscrita" class="nuvemPalavras" role="img" aria-label="Nuvem de palavras com as respostas mais citadas. O texto a seguir resume o resultado."></div>
                 <p> Conforme ilustrado na nuvem de palavras acima, o tipo de avaliação individual foi citada com
                     frequência. Porém, esses profissionais indicaram o uso de recursos diferenciados para solicitar o
                     registro da escrita infantil, não apenas o uso da fala (ditado). Por exemplo, foram citados uso de
@@ -374,7 +350,7 @@
                 <p class="titulos__grafico_pergunta">Durante o período de pandemia, como você está avaliando ou avaliou
                     a escrita das crianças?</p>
                 <br>
-                <div id="periodoRemoto" class="nuvemPalavras"></div>
+                <div id="periodoRemoto" class="nuvemPalavras" role="img" aria-label="Nuvem de palavras com as respostas mais citadas. O texto a seguir resume o resultado."></div>
                 <p> Conforme ilustrado na nuvem de palavras mais citadas, a maioria dos profissionais indicou que, mesmo
                     com a manutenção de atividades remotas, não estavam avaliando a escrita das crianças ainda. Outros,
                     por sua vez, falaram sobre uso de atividades impressas e envio de fotografias pelos familiares.
@@ -493,8 +469,17 @@
 
 
     </div>
+        <p class="container"><a class="voltar" href="index.html#pesquisa">Voltar à página inicial</a></p>
+    </main>
 
-
+    <footer class="font-small footer bg-light">
+        <div class="footer-copyright text-center py-3">© 2019–2026 PixelLab • CLAT
+            <br>
+            <a href="privacidade.html">Política de Privacidade</a> •
+            <a href="exclusao-de-dados.html">Excluir conta e dados</a> •
+            <a href="mailto:clat.suporte@gmail.com">clat.suporte@gmail.com</a>
+        </div>
+    </footer>
 
     <script src="https://unpkg.com/popper.js@1"></script>
     <script src="https://unpkg.com/tippy.js@5"></script>
@@ -540,20 +525,8 @@
     </script>
 
     <script src="js/graficos_professores.js"></script>
+    <script src="js/graficos_acessivel.js"></script>
 
-
-
-    <!-- Optional JavaScript -->
-    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
-    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
-        integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
-        crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"
-        integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1"
-        crossorigin="anonymous"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"
-        integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM"
-        crossorigin="anonymous"></script>
 </body>
 
 </html>

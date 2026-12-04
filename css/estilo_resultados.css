@@ -477,3 +477,33 @@ vertical-align: middle;
     display: block;
     width: 0;
 }
+/* ---------- 2026 fixes ---------- */
+
+/* Quote cards: 1.25em leading was too tight to read. */
+.example-twitter p {
+    line-height: 1.5;
+}
+
+/* Percentages that sit on the green map need their own background (was 2.6:1). */
+.text_circle_black {
+    color: #262626;
+    background: #fff;
+    padding: 0 0.3em;
+    border-radius: 4px;
+}
+
+.texto-explicativo,
+.row .col > p,
+.row [class*="col-"] > p {
+    max-width: 68ch;
+}
+
+.texto-explicativo {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+h1 {
+    font-size: clamp(1.75rem, 1.3rem + 1.6vw, 2.5rem);
+    margin-top: 2.5rem;
+}
