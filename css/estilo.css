@@ -117,6 +117,12 @@ a:not([href]):not([tabindex]):focus {
   font-weight: 600;
 }
 
+/* Default Bootstrap link blue is below 4.5:1 on the light footer. */
+.footer a {
+  color: #01579b;
+  text-decoration: underline;
+}
+
 .texto-clat {
   color: #0277bd;
   letter-spacing: 0.2em;
