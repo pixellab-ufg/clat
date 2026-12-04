@@ -620,9 +620,7 @@
             <div class="col post">
 
                 <!-- GitHub Pages has no form backend: the form opens the visitor's e-mail app. -->
-                <form name="contato" onsubmit="event.preventDefault(); window.location.href = 'mailto:clat.suporte@gmail.com?subject=' + encodeURIComponent('Contato pelo site do CLAT') + '&body=' + encodeURIComponent(this.mensagem.value + '
-
-' + this.email.value);">
+                <form name="contato" onsubmit="event.preventDefault(); window.location.href = 'mailto:clat.suporte@gmail.com?subject=' + encodeURIComponent('Contato pelo site do CLAT') + '&body=' + encodeURIComponent(this.mensagem.value + String.fromCharCode(10, 10) + this.email.value);">
                     <div class="card rounded-0">
                         <h2 class="titulo text-center" name="translate" caption="mensagem"></h2>
                         <div class="card-body">
