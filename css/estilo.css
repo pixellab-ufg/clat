@@ -120,10 +120,15 @@ main:focus {
   padding-left: 1em;
 }
 
-#menu li a:hover,
-#menu li a.active {
-  border-bottom: 3px solid #e0114f;
-  color: #a94a00 !important;
+#menu .nav-link {
+  border-bottom: 3px solid transparent;
+}
+
+#menu .nav-link:hover,
+#menu .nav-link:focus-visible,
+#menu .nav-link.active {
+  border-bottom-color: #0277bd;
+  color: #01579b !important;
 }
 
 .marca {
@@ -154,8 +159,14 @@ main:focus {
   border-radius: 0;
 }
 
+.idiomas .btn:hover,
+.idiomas .btn:focus-visible,
 .idiomas .btn[aria-pressed="true"] {
   border-bottom-color: #0277bd;
+  color: #01579b;
+}
+
+.idiomas .btn[aria-pressed="true"] {
   font-weight: 700;
 }
 
