@@ -5,23 +5,34 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Excluir conta e dados – CLAT e CLAT Pro</title>
 <meta name="description" content="Como pedir a exclusão da conta e dos dados dos aplicativos CLAT e CLAT Pro.">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css"
+  integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">
+<link rel="stylesheet" href="css/estilo.css">
 <link rel="stylesheet" href="politica.css">
 </head>
 <body>
-<main class="wrap">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
-<header class="top">
-  <img src="clat-logo.png" alt="Logotipo do CLAT">
-  <div>
-    <p class="org">Pixellab UFG · Universidade Federal de Goiás</p>
-    <h1>Excluir conta e dados do CLAT e do CLAT Pro</h1>
-    <p class="meta">Aplicativos <code>com.clat</code> e <code>com.clatpro</code></p>
-  </div>
+<header>
+  <nav class="navbar navbar-light bg-light fixed-top" aria-label="Principal">
+    <a class="navbar-brand pl-lg-5" href="index.html">
+      <img src="images/logoLetras.png" class="marca" width="158" height="48" alt="CLAT, página inicial">
+    </a>
+    <a class="voltar-topo btn fundo__azul" href="index.html">Página inicial</a>
+  </nav>
+</header>
+
+<main id="conteudo" class="container documento" tabindex="-1">
+<header class="documento-cabecalho border-bottom">
+  <h1 class="titulo">Excluir conta e dados do CLAT e do CLAT Pro</h1>
+  <p>Aplicativos <code>com.clat</code> e <code>com.clatpro</code></p>
 </header>
 
 <p>Você pode pedir a exclusão da sua conta e de todos os dados ligados a ela, inclusive os dados das crianças que você cadastrou. Esta página explica como fazer o pedido e o que acontece depois.</p>
 
 <h2 id="como">Como pedir a exclusão</h2>
+<p><a class="btn fundo__azul rounded-0 px-3 py-2" href="mailto:clat.suporte@gmail.com?subject=Exclus%C3%A3o%20de%20conta%20e%20dados%20-%20CLAT&amp;body=Quero%20excluir%20minha%20conta%20e%20os%20dados%20associados.%0A%0AAplicativo%20(CLAT%20ou%20CLAT%20Pro)%3A%20%0AE-mail%20da%20conta%20Google%20usada%20no%20login%3A%20%0ANome%20da%20crian%C3%A7a%20(se%20o%20pedido%20incluir%20dados%20de%20crian%C3%A7a)%3A%20">Pedir exclusão por e-mail</a></p>
 <ol class="steps">
   <li><strong>Escreva um e-mail</strong> para <a href="mailto:clat.suporte@gmail.com?subject=Exclus%C3%A3o%20de%20conta%20e%20dados%20-%20CLAT&amp;body=Quero%20excluir%20minha%20conta%20e%20os%20dados%20associados.%0A%0AAplicativo%20(CLAT%20ou%20CLAT%20Pro)%3A%20%0AE-mail%20da%20conta%20Google%20usada%20no%20login%3A%20%0ANome%20da%20crian%C3%A7a%20(se%20o%20pedido%20incluir%20dados%20de%20crian%C3%A7a)%3A%20">clat.suporte@gmail.com</a>.</li>
   <li><strong>Envie o e-mail pela mesma conta Google</strong> que você usa no aplicativo. Assim confirmamos que o pedido é seu. Se não puder, diga qual é o e-mail da conta e responda à nossa confirmação.</li>
@@ -34,12 +45,11 @@
   </li>
   <li><strong>Aguarde a confirmação.</strong> Respondemos em até 15 dias e apagamos os dados em até 30 dias depois da confirmação.</li>
 </ol>
-<p><a class="btn" href="mailto:clat.suporte@gmail.com?subject=Exclus%C3%A3o%20de%20conta%20e%20dados%20-%20CLAT&amp;body=Quero%20excluir%20minha%20conta%20e%20os%20dados%20associados.%0A%0AAplicativo%20(CLAT%20ou%20CLAT%20Pro)%3A%20%0AE-mail%20da%20conta%20Google%20usada%20no%20login%3A%20%0ANome%20da%20crian%C3%A7a%20(se%20o%20pedido%20incluir%20dados%20de%20crian%C3%A7a)%3A%20">Pedir exclusão por e-mail</a></p>
 
 <h2 id="apagado">O que apagamos</h2>
 <div class="table-scroll">
-<table>
-  <thead><tr><th>Dado</th><th>O que acontece</th></tr></thead>
+<table class="table table-bordered">
+  <thead class="bg-light"><tr><th scope="col">Dado</th><th scope="col">O que acontece</th></tr></thead>
   <tbody>
     <tr><td>Nome, e-mail e foto da conta Google</td><td>Apagados.</td></tr>
     <tr><td>Cadastro da criança (nome, nascimento, escola, foto, e-mails vinculados)</td><td>Apagado.</td></tr>
@@ -67,11 +77,13 @@
 <h2 id="mais">Saiba mais</h2>
 <p>Leia a <a href="privacidade.html">Política de Privacidade</a> para ver quais dados coletamos e por quê.</p>
 
-<footer>
-  <p>CLAT e CLAT Pro · Pixellab UFG · Instituto de Informática · Universidade Federal de Goiás</p>
-  <p><a href="index.html">Página inicial</a> · <a href="privacidade.html">Política de Privacidade</a></p>
-</footer>
-
 </main>
+
+<footer class="footer bg-light">
+  <div class="container text-center py-3">
+    <p class="mb-1">CLAT e CLAT Pro · PixelLab UFG · Instituto de Informática · Universidade Federal de Goiás</p>
+    <p class="mb-0"><a href="index.html">Página inicial</a> · <a href="privacidade.html">Política de Privacidade</a></p>
+  </div>
+</footer>
 </body>
 </html>
