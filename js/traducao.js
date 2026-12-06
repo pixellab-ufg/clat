@@ -64,7 +64,40 @@
     tese_titulo: "PhD dissertation",
     tese_texto:
       "CLAT grew out of Jaline Mombach's doctoral research in computer science. She defended her dissertation in December 2022 at the Federal University of Goiás.",
+    tese_etica: "The Research Ethics Committee of the Federal University of Goiás approved the study.",
+    tese_percurso: "Explore how the research shaped CLAT",
     tese_link: "Read the dissertation in the UFG repository (in Portuguese)",
+
+    percurso_pagina: "How CLAT was developed · CLAT",
+    percurso_titulo: "How CLAT was developed",
+    percurso_linha_fina: "From pencil-and-paper dictation to the CLAT and CLAT Pro apps",
+    percurso_intro:
+      "How can teachers assess early writing remotely and still observe children's handwriting and how they read back what they wrote? This question guided Jaline Mombach's doctoral research at the Institute of Informatics of the Federal University of Goiás (UFG), under the supervision of Fabrizzio Soares.",
+    percurso_etica_titulo: "Research ethics approval",
+    percurso_etica:
+      "The UFG Research Ethics Committee (CEP/UFG) approved the study under decision No. 3.914.923. The study is registered in Plataforma Brasil under CAAE 27555419.2.0000.5083. Participating teachers and the children's legal guardians signed the relevant consent forms.",
+    percurso_investigacao_titulo: "What pencil-and-paper assessments reveal",
+    percurso_investigacao:
+      "When children point to what they wrote as they read it aloud, teachers can see how they connect spoken sounds to their writing. The research began by examining this practice and mapping existing digital tools. After schools closed in 2020, two online surveys gathered responses from 104 literacy professionals and 119 parents and guardians of children ages 4 to 7.",
+    percurso_ilustracao_alt: "Open a larger illustration of the pencil-and-paper assessment",
+    percurso_ilustracao_legenda:
+      "The child writes a word and points to it while reading it aloud. The teacher marks the paper to show how the child read it.",
+    percurso_questionarios: "See the results of the 2020 surveys (in Portuguese)",
+    percurso_desenvolvimento_titulo: "From one prototype to two apps",
+    percurso_desenvolvimento_1:
+      "The study used Design Science Research to investigate the problem, build prototypes, and evaluate them with users. In the first prototype, the tablet dictated words using a synthesized voice. Teacher feedback showed that educators needed to adapt the content and instructions to their classroom practices.",
+    percurso_desenvolvimento_2:
+      "CLAT Pro lets teachers create activities with their own recordings and images. In CLAT, children write with a finger or stylus and then read aloud. The app captures their handwriting, voice, and reading gestures for teachers to review.",
+    percurso_avaliacao_titulo: "Testing with children and evaluating the apps in schools",
+    percurso_avaliacao_1:
+      "In the concept test, eight children ages 4 to 7 completed the same dictation exercise in three ways: on paper, on a tablet with a finger, and on a tablet with a stylus. The stylus was the favorite in that test. In the school sessions, some children switched between the stylus and their finger.",
+    percurso_avaliacao_2:
+      "The school evaluation involved 92 children and six teachers across seven classes at three schools. Teachers prepared the activities and then reviewed the children's writing and reading in the app. In interviews, all six teachers said they were able to assess early writing using the records available to them.",
+    percurso_fontes_titulo: "Dissertation and case study",
+    percurso_defesa:
+      "The dissertation was defended at UFG on December 21, 2022. Section 4.2 documents the ethics approval. Chapters 7 and 8 describe the tests with children and the school evaluation.",
+    percurso_portfolio: "Read the full case study in Jaline Mombach's portfolio (in Portuguese)",
+    percurso_inicio: "Home",
 
     equipe_titulo: "Team",
     papel_orientador: "Advisor",
