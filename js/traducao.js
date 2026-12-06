@@ -2,28 +2,32 @@
  * PT/EN switch for index.html.
  * The Portuguese text lives in the HTML, so the page reads fine without JS.
  * Elements carry data-i18n (text), data-i18n-html (text with links),
- * data-i18n-alt (img alt), data-i18n-src (img src) or data-i18n-aria (aria-label).
+ * data-i18n-alt (img alt), data-i18n-src (img src), data-i18n-aria (aria-label)
+ * or data-i18n-title (title attribute).
  * The choice is saved in localStorage.
  */
 (function () {
   "use strict";
 
   var en = {
+    pagina_titulo: "CLAT · Assessing children's early writing",
     pular: "Skip to content",
+    nav_principal: "Main navigation",
     abrir_menu: "Open menu",
+    logo_inicio: "CLAT home",
     nav_apps: "Apps",
     nav_sobre: "About",
     nav_equipe: "Team",
     nav_pesquisa: "2020 surveys",
-    nav_publicacoes: "Papers",
+    nav_publicacoes: "Publications",
     nav_contato: "Contact",
 
-    alt_abertura: "A child's hand writing with a finger on a tablet screen",
-    titulo: "Children's early writing assessment",
+    alt_abertura: "A child writing on a tablet",
+    titulo: "Assessing children's early writing",
     intro:
-      "CLAT brings the writing assessments that teachers do with pencil and paper to tablets and phones. The child writes with a finger; the teacher follows the handwriting and gets a report. Research by PixelLab, at the Institute of Informatics of the Federal University of Goiás, Brazil.",
+      "CLAT brings traditional pencil-and-paper writing assessments to tablets and phones. Children write with a finger, and teachers can review their writing strokes and receive a report. CLAT grew out of research at PixelLab, part of the Institute of Informatics at the Federal University of Goiás in Brazil.",
     publico_pro: "For teachers and literacy professionals",
-    publico_clat: "For the child, with a guardian",
+    publico_clat: "For children, with a parent or guardian",
     badge_play:
       "https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png",
     badge_pro: "Get CLAT Pro on Google Play",
@@ -31,77 +35,92 @@
 
     apps_titulo: "Two apps, one system",
     apps_pro:
-      "For teachers and other literacy professionals. You register the children, create dictation and writing activities with your own voice and pictures, and follow each child's results.",
+      "Teachers and other literacy professionals can register children, create dictation and writing activities with their own recordings and images, and review each child's results.",
     apps_clat:
-      "For the child, always with a guardian. The guardian signs in with a Google account, gives consent and unlocks the app. The child writes with a finger or a stylus and reads back what they wrote.",
+      "Children use CLAT with a parent or guardian, who signs in with a Google account and gives consent before they can use the app. Children write with a finger or stylus and read aloud what they wrote.",
     apps_nota:
-      'No ads and non-profit. See how we handle data in the <a href="privacidade.html">Privacy Policy</a> (in Portuguese).',
+      'CLAT is a nonprofit project, and neither app contains ads. See how we handle data in the <a href="privacidade.html" hreflang="pt-BR">Privacy Policy</a> (in Portuguese).',
+    apps_video_titulo: "Introduction to CLAT Pro (video)",
 
     sobre_titulo: "About",
     sobre_1:
-      "The Children Literacy Aid Tools (CLAT) project started as a way to use technology to support early literacy, especially the assessment of children's writing.",
+      "The Children Literacy Aid Tools (CLAT) project explores how technology can support early literacy, with a focus on assessing children's writing.",
     sobre_2:
-      "Under the National Pact for Literacy at the Right Age (PNAIC), a Brazilian federal program created in 2012, some municipal education departments monitored the program with regular assessments of children's writing. Every two months, teachers had to run several assessments, one child at a time. Many of them struggled with:",
-    sobre_li1: "literacy classes with 20 or more children;",
+      "Brazil launched the National Pact for Literacy at the Right Age (PNAIC) in 2012. As part of the program, some municipal education departments monitored children's writing through regular assessments. Every two months, teachers assessed children one at a time. Many teachers faced the following challenges:",
+    sobre_li1: "assessing children in classes of 20 or more;",
     sobre_li2:
-      "needing another school professional to look after the rest of the class while the teacher assesses one child;",
-    sobre_li3: "organising the children's records by hand;",
+      "finding another staff member to supervise the rest of the class during individual assessments;",
+    sobre_li3: "organizing children's records by hand;",
     sobre_li4:
-      "sharing results with the other professionals who work with children at this stage, such as psychologists, speech therapists and educational psychologists.",
+      "sharing results with other professionals who work with children at this stage, such as psychologists, speech-language pathologists, and educational psychologists.",
     sobre_3:
-      "PNAIC has been discontinued, but writing assessments are still part of everyday life in literacy classrooms.",
+      "Writing assessments remain part of everyday classroom practice in early literacy after the end of PNAIC.",
     proposta_titulo: "Our proposal",
     proposta_1:
-      "We built a way for writing assessments, traditionally done on paper, to also happen in a digital environment. The specialist creates early writing activities and the app records the child's handwriting. Each activity can be fully customised with the specialist's own voice and pictures. Depending on the device, the child writes with a finger or a stylus, on drawing tablets, tablets or phones.",
+      "We designed CLAT so educators can administer traditional writing assessments digitally. Educators create early writing activities with their own recordings and images, and the app captures each child's handwriting. Depending on the device, children write with a finger or stylus on a graphics tablet, tablet, or phone.",
     proposta_2:
-      "Besides the handwriting, CLAT records the gestures the child makes while reading back what they wrote, which are important signs for the assessment. At the end of the activity, the app produces a report similar to the one specialists use in the pencil-and-paper assessment.",
-    tese_titulo: "PhD thesis",
+      "CLAT also records the child's gestures as they read aloud what they wrote. These gestures give educators additional clues for the assessment. At the end of the activity, the app generates a report similar to those used in pencil-and-paper assessments.",
+    proposta_video_titulo: "How CLAT works (video)",
+    tese_titulo: "PhD dissertation",
     tese_texto:
-      "CLAT is the result of Jaline Mombach's PhD thesis in Computer Science, defended in December 2022 at the Federal University of Goiás.",
-    tese_link: "Read the thesis in the UFG repository (in Portuguese)",
+      "CLAT grew out of Jaline Mombach's doctoral research in computer science. She defended her dissertation in December 2022 at the Federal University of Goiás.",
+    tese_link: "Read the dissertation in the UFG repository (in Portuguese)",
 
     equipe_titulo: "Team",
     papel_orientador: "Advisor",
     papel_discente: "Student",
-    papel_colaboradora: "Collaborating professor",
+    papel_colaboradora: "Faculty collaborator",
     papel_egressa: "Alumna",
-    apoio_titulo: "Support",
+    apoio_titulo: "Project supporters",
 
     pesquisa_titulo: "2020 surveys",
     pesquisa_1:
-      "From April to June 2020 we ran two online surveys. One asked mothers, fathers and guardians of children aged 4 to 7 about remote learning during the COVID-19 pandemic. The other asked professionals who work with children learning to write how writing activities and assessments are done.",
-    confira: "See the survey summaries (in Portuguese):",
-    pesquisa_link_prof: "Survey with professionals",
-    pesquisa_link_pais: "Survey with mothers, fathers or guardians",
+      "From April to June 2020, we conducted two online surveys. One asked parents and guardians of children ages 4 to 7 about remote learning during the COVID-19 pandemic. The other asked literacy professionals how they conduct writing activities and assess children's writing.",
+    confira: "Survey summaries (in Portuguese)",
+    pesquisa_link_prof: "Survey of literacy professionals",
+    pesquisa_link_pais: "Survey of parents and guardians",
 
-    publicacoes_titulo: "Papers",
+    publicacoes_titulo: "Publications",
     premio_titulo: "Award",
     premio_texto:
-      "Best work of the 5th Luiz Fernando Computing Award, offered by the Brazilian Computer Society's Special Committee on Multimedia and Web Systems (CE-WebMedia)",
-    apresentacoes_titulo: "Talks",
-    video_defesa: "PhD defence, PPGCC-UFG, 2022",
-    capa_defesa_titulo: "PhD defence",
+      "Winner of the fifth Luiz Fernando Computing Award, presented by the Brazilian Computer Society's Special Committee on Multimedia and Web Systems (CE-WebMedia)",
+    apresentacoes_titulo: "Presentations",
+    video_defesa: "PhD defense, PPGCC-UFG, 2022",
+    capa_defesa_titulo: "PhD defense",
+    capa_defesa_info: "Jaline Mombach · PPGCC-UFG · December 21, 2022",
     capa_assistir: "Watch on YouTube",
     video_idc: "Interaction Design and Children (IDC), 2022",
-    video_webmedia: "Luiz Fernando Award final, WebMedia 2020",
+    video_idc_titulo: "Presentation at IDC 2022 (video)",
+    video_webmedia: "Final round of the Luiz Fernando Award at WebMedia 2020",
+    video_webmedia_titulo: "Final round of the Luiz Fernando Award at WebMedia 2020 (video)",
 
     midia_titulo: "In the news",
+    midia_educamais: "UFG researchers develop technology to help children learn to read and write",
+    midia_mundo_fonte: "Mundo UFG · video",
+    midia_mundo: "Interview with Professor Fabrizzio Soares and student Jaline Mombach about the CLAT project",
+    midia_cancao: "Researchers develop software to help children learn to read and write",
+    midia_ufg: "App developed by a UFG Institute of Informatics student wins an award at WebMedia 2020",
+    midia_inf_premio: "UFG Institute of Informatics doctoral project wins the Luiz Fernando Award at WebMedia 2020",
+    midia_radio_fonte: "Rádio Gov (EBC) · audio · 2020",
+    midia_radio: "UFG researcher develops a tool to assess children's early writing",
+    midia_inf_prototipo: "UFG Institute of Informatics PhD student builds a prototype to support early literacy",
+    midia_jornal: "UFG research leads to technology that supports children's literacy",
 
     contato_titulo: "Send us a message",
     campo_email: "Your email",
     campo_mensagem: "Message",
-    enviar: "Send",
+    enviar: "Open email app",
     enviar_ajuda:
-      "The button opens your email app with the message ready. If nothing happens, write to clat.suporte@gmail.com.",
+      "This opens a draft in your email app. You can also write to clat.suporte@gmail.com.",
 
     rodape_privacidade: "Privacy Policy",
-    rodape_exclusao: "Delete account and data",
+    rodape_exclusao: "Delete your account and data",
   };
 
   var KEY = "clat-idioma";
   var originals = new Map();
   var selector =
-    "[data-i18n],[data-i18n-html],[data-i18n-alt],[data-i18n-src],[data-i18n-aria]";
+    "[data-i18n],[data-i18n-html],[data-i18n-alt],[data-i18n-src],[data-i18n-aria],[data-i18n-title]";
 
   function remember() {
     document.querySelectorAll(selector).forEach(function (el) {
@@ -110,6 +129,7 @@
         alt: el.getAttribute("alt"),
         src: el.getAttribute("src"),
         aria: el.getAttribute("aria-label"),
+        title: el.getAttribute("title"),
       });
     });
   }
@@ -141,6 +161,10 @@
       if (el.hasAttribute("data-i18n-aria")) {
         var l = en[el.getAttribute("data-i18n-aria")];
         el.setAttribute("aria-label", english && l ? l : o.aria);
+      }
+      if (el.hasAttribute("data-i18n-title")) {
+        var title = en[el.getAttribute("data-i18n-title")];
+        el.setAttribute("title", english && title ? title : o.title);
       }
     });
 
