@@ -8,26 +8,43 @@
         content="CLAT e CLAT Pro: aplicativos para avaliar a escrita inicial de crianças em alfabetização no tablet ou no celular. Pesquisa do PixelLab, Universidade Federal de Goiás.">
     <meta name="author" content="PixelLab UFG">
 
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="CLAT">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:url" content="https://pixellab-ufg.github.io/clat/">
+    <meta property="og:title" content="CLAT · avaliação da escrita inicial infantil">
+    <meta property="og:description"
+        content="CLAT e CLAT Pro: aplicativos para avaliar a escrita inicial de crianças em alfabetização no tablet ou no celular. Pesquisa do PixelLab, Universidade Federal de Goiás.">
+    <meta property="og:image" content="https://pixellab-ufg.github.io/clat/images/og-clat.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Logo do CLAT ao lado da mão de uma criança escrevendo num tablet">
+    <meta name="twitter:card" content="summary_large_image">
+
     <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-    <title data-i18n="pagina_titulo">CLAT · avaliação da escrita inicial infantil</title>
+    <title>CLAT</title>
 
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css"
         integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">
-    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="preload" href="fonts/grandstander-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/home.css">
 
     <script src="https://kit.fontawesome.com/d31d79fcac.js" crossorigin="anonymous"></script>
 </head>
 
-<body data-spy="scroll" data-target="#menu" data-offset="110">
+<body class="home" data-spy="scroll" data-target="#menu" data-offset="96">
 
     <a class="pular" href="#conteudo" data-i18n="pular">Pular para o conteúdo</a>
 
     <header>
-        <nav id="menu" class="navbar navbar-expand-lg navbar-light bg-light fixed-top" aria-label="Principal"
+        <nav id="menu" class="navbar navbar-expand-lg navbar-dark fixed-top" aria-label="Principal"
             data-i18n-aria="nav_principal">
-            <a class="navbar-brand pl-lg-5" href="#inicio">
+            <a class="navbar-brand" href="#inicio">
                 <img src="images/logoLetras.png" class="marca" width="158" height="48" alt="CLAT, página inicial"
                     data-i18n-alt="logo_inicio">
+                <img src="images/ufg.svg" class="marca-ufg" width="145" height="70" alt="UFG">
             </a>
             <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navegacao"
                 aria-controls="navegacao" aria-expanded="false" aria-label="Abrir menu" data-i18n-aria="abrir_menu">
@@ -36,11 +53,11 @@
 
             <div class="collapse navbar-collapse" id="navegacao">
                 <ul class="navbar-nav ml-auto">
-                    <li class="nav-item"><a class="nav-link" href="#sobre" data-i18n="nav_sobre">Sobre</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#equipe" data-i18n="nav_equipe">Equipe</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#aplicativos" data-i18n="nav_apps">Aplicativos</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#pesquisa" data-i18n="nav_pesquisa">Pesquisas 2020</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#para-quem" data-i18n="nav_para_quem">Para quem</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#como-funciona" data-i18n="nav_como">Como funciona</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#pesquisa" data-i18n="nav_pesquisa">Pesquisa</a></li>
                     <li class="nav-item"><a class="nav-link" href="#publicacoes" data-i18n="nav_publicacoes">Publicações</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#equipe" data-i18n="nav_equipe">Equipe</a></li>
                     <li class="nav-item"><a class="nav-link" href="#contato" data-i18n="nav_contato">Contato</a></li>
                 </ul>
                 <div class="idiomas" role="group" aria-label="Idioma / Language">
@@ -57,236 +74,270 @@
 
     <main id="conteudo" tabindex="-1">
 
-        <section id="inicio">
-            <div class="container-fluid d-flex justify-content-end">
-                <div class="row no-gutters align-items-center">
-                    <div class="col-lg-6 col-md-12 order-2 order-lg-1">
-                        <img class="img-fluid imagem__principal" src="images/desenho.svg" width="1000" height="875"
-                            alt="Mão de uma criança escrevendo com o dedo na tela de um tablet"
+        <section id="inicio" class="campo campo--azul">
+            <div class="container inicio">
+                <div class="inicio__texto">
+                    <h1 data-i18n-html="titulo">Avaliação <span class="text-nowrap">da escrita</span> <span class="text-nowrap">inicial infantil</span></h1>
+                    <p class="inicio__lead" data-i18n-html="intro">A criança escreve e lê em voz alta. <br class="d-none d-lg-inline">A professora observa sinais além do traço.</p>
+
+
+                    <!-- CLAT Pro comes first: the child app only opens activities a teacher created in it. -->
+                    <div class="peca peca--laranja chamada">
+                        <img class="chamada__icone" src="images/icone-clatpro.png" width="72" height="72" alt="">
+                        <div>
+                            <p class="chamada__titulo" data-i18n="inicio_comece">Comece pelo CLAT Pro</p>
+                            <p class="chamada__texto" data-i18n="publico_pro">Para professoras e profissionais de
+                                alfabetização</p>
+                            <a class="loja" href="https://play.google.com/store/apps/details?id=com.clatpro" target="_blank" rel="noopener" aria-label="Baixar o CLAT Pro na Google Play" data-i18n-aria="badge_pro">
+                                <svg class="loja__icone" viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="#00a0ff" d="M3 2.5 13.2 12 3 21.5z"/><path fill="#00e676" d="M3 2.5 16.4 9 13.2 12z"/><path fill="#ff3d47" d="M3 21.5 16.4 15 13.2 12z"/><path fill="#ffc400" d="M16.4 9 21 12l-4.6 3-3.2-3z"/></svg>
+                                <span><small data-i18n="badge_disponivel">Disponível no</small> Google Play</span>
+                            </a>
+                        </div>
+                    </div>
+                    <p class="inicio__nota" data-i18n-html="inicio_responsavel">Responsável? A criança usa o <a
+                            href="#responsavel">CLAT</a>, com você.</p>
+                    <p class="inicio__nota inicio__nota--miuda" data-i18n-html="inicio_ufg">Os aplicativos são gratuitos para <span class="text-md-nowrap">celulares e tablets Android.</span></p>
+                </div>
+
+                <div class="inicio__arte">
+                    <div class="peca peca--branca inicio__cena">
+                        <img src="images/ditado-cena-1.webp" width="640" height="550"
+                            alt="Uma professora sorri e fala com um menino, que escreve numa folha de papel."
                             data-i18n-alt="alt_abertura">
                     </div>
+                    <p class="letras" aria-hidden="true"><span class="letra letra--rosa">C</span><span
+                            class="letra letra--laranja">L</span><span class="letra letra--amarelo">A</span><span
+                            class="letra letra--verde">T</span></p>
+                </div>
+            </div>
+        </section>
 
-                    <div class="col-lg-6 col-md-12 order-1 order-lg-2 text-left texto__principal">
-                        <p class="texto-clat" lang="en">CHILDREN LITERACY AID TOOLS</p>
-                        <h1 data-i18n="titulo">Avaliação da escrita inicial infantil</h1>
+        <section id="para-quem" class="campo campo--amarelo">
+            <span id="aplicativos" class="ancora-antiga"></span>
+            <div class="container">
+                <h2 class="titulo-secao" data-i18n="paraquem_titulo">Para quem é</h2>
+                <p class="secao__lead" data-i18n="paraquem_intro">Dois aplicativos que trabalham juntos: a professora
+                    cria a atividade no CLAT Pro, e a criança faz no CLAT, com um responsável.</p>
 
-                        <p data-i18n="intro">O CLAT leva para o tablet e o celular as sondagens de escrita que
-                            professoras fazem com lápis e papel. A criança escreve com o dedo; a professora acompanha o
-                            traçado e recebe o relatório. Pesquisa desenvolvida pelo PixelLab, no Instituto de
-                            Informática da Universidade Federal de Goiás.</p>
-
-                        <div class="lojas">
-                            <div class="app-card">
-                                <img class="app-card__icone" src="images/icone-clatpro.png" width="72" height="72"
-                                    alt="">
-                                <p class="app-card__nome">CLAT Pro</p>
-                                <p class="app-card__publico" data-i18n="publico_pro">Para professoras e profissionais
-                                    de alfabetização</p>
-                                <a class="app-card__loja"
-                                    href="https://play.google.com/store/apps/details?id=com.clatpro" target="_blank"
-                                    rel="noopener">
-                                    <img src="https://play.google.com/intl/en_us/badges/static/images/badges/pt-br_badge_web_generic.png"
-                                        data-i18n-src="badge_play" width="646" height="250"
-                                        alt="Baixar o CLAT Pro na Google Play" data-i18n-alt="badge_pro">
-                                </a>
-                            </div>
-                            <div class="app-card">
-                                <img class="app-card__icone" src="images/icone-clat.png" width="72" height="72" alt="">
-                                <p class="app-card__nome">CLAT</p>
-                                <p class="app-card__publico" data-i18n="publico_clat">Para a criança, com um
-                                    responsável</p>
-                                <a class="app-card__loja" href="https://play.google.com/store/apps/details?id=com.clat"
-                                    target="_blank" rel="noopener">
-                                    <img src="https://play.google.com/intl/en_us/badges/static/images/badges/pt-br_badge_web_generic.png"
-                                        data-i18n-src="badge_play" width="646" height="250"
-                                        alt="Baixar o CLAT na Google Play" data-i18n-alt="badge_clat">
-                                </a>
+                <div class="caminhos">
+                    <article class="peca peca--laranja caminho" id="professora" aria-labelledby="caminho-prof">
+                        <div class="caminho__topo">
+                            <img src="images/icone-clatpro.png" width="64" height="64" alt="">
+                            <div>
+                                <h3 id="caminho-prof" data-i18n="prof_titulo">Para a professora</h3>
+                                <p class="caminho__app">CLAT Pro</p>
                             </div>
                         </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+                        <ol class="passos">
+                            <li><span class="numero numero--rosa" aria-hidden="true">1</span><span data-i18n="prof_1">Entre com sua conta Google e cadastre
+                                    cada criança com o e-mail do responsável.</span></li>
+                            <li><span class="numero numero--azul" aria-hidden="true">2</span><span data-i18n="prof_2">Crie a atividade: um ditado com a sua
+                                    voz e as suas figuras, ou uma escrita temática. Escolha as crianças e a
+                                    data.</span></li>
+                            <li><span class="numero numero--verde" aria-hidden="true">3</span><span data-i18n="prof_3">Veja os resultados: o traçado, o áudio
+                                    da leitura e um relatório em PDF.</span></li>
+                        </ol>
+                        <a class="loja" href="https://play.google.com/store/apps/details?id=com.clatpro" target="_blank" rel="noopener" aria-label="Baixar o CLAT Pro na Google Play" data-i18n-aria="badge_pro">
+                                <svg class="loja__icone" viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="#00a0ff" d="M3 2.5 13.2 12 3 21.5z"/><path fill="#00e676" d="M3 2.5 16.4 9 13.2 12z"/><path fill="#ff3d47" d="M3 21.5 16.4 15 13.2 12z"/><path fill="#ffc400" d="M16.4 9 21 12l-4.6 3-3.2-3z"/></svg>
+                                <span><small data-i18n="badge_disponivel">Disponível no</small> Google Play</span>
+                            </a>
+                    </article>
 
-        <section id="aplicativos" class="container-fluid">
-            <div class="container pt-5">
-                <h2 class="h1" data-i18n="apps_titulo">Dois aplicativos, um só sistema</h2>
-                <div class="row">
-                    <div class="col-md-6">
-                        <h3 class="nomes">CLAT Pro</h3>
-                        <p data-i18n="apps_pro">Para professoras e outros profissionais de alfabetização. Você
-                            cadastra as crianças, cria atividades de ditado e de escrita com a sua voz e as suas
-                            figuras, e acompanha os resultados de cada criança.</p>
-                    </div>
-                    <div class="col-md-6">
-                        <h3 class="nomes">CLAT</h3>
-                        <p data-i18n="apps_clat">Para a criança, sempre com um responsável. O responsável entra com a
-                            conta Google, dá o consentimento e libera o uso. A criança escreve com o dedo ou com uma
-                            caneta de toque e lê o que escreveu.</p>
-                    </div>
-                </div>
-                <p data-i18n-html="apps_nota">Sem anúncios e sem fins lucrativos. Veja como tratamos os dados na <a
-                        href="privacidade.html">Política de Privacidade</a>.</p>
-
-                <div class="video">
-                    <iframe src="https://www.youtube.com/embed/Lypk4rm9GGA" title="Conheça o CLAT Pro (vídeo)"
-                        data-i18n-title="apps_video_titulo" loading="lazy"
-                        allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                        allowfullscreen></iframe>
-                </div>
-            </div>
-        </section>
-
-        <section class="container-fluid mx-auto" id="sobre">
-            <div class="container areasColor">
-                <div class="row border rounded areaBranca p-md-5 pt-5">
-                    <div class="col">
-                        <h2 class="h1" data-i18n="sobre_titulo">Sobre</h2>
-                        <p data-i18n="sobre_1">O projeto <span lang="en">Children Literacy Aid Tools</span> (CLAT)
-                            surgiu como uma proposta de uso da tecnologia para apoiar a fase de alfabetização infantil,
-                            especialmente a avaliação da escrita.</p>
-                        <p data-i18n="sobre_2">No Pacto Nacional pela Alfabetização na Idade Certa (PNAIC), programa
-                            federal criado em 2012, algumas secretarias municipais de educação acompanhavam o programa
-                            com avaliações periódicas da escrita das crianças. A cada bimestre, as professoras
-                            precisavam aplicar várias avaliações, uma criança de cada vez. Muitas encontravam
-                            dificuldades:</p>
-                        <ul>
-                            <li data-i18n="sobre_li1">salas de alfabetização com 20 crianças ou mais;</li>
-                            <li data-i18n="sobre_li2">a necessidade de outro profissional da escola cuidar do restante
-                                da turma enquanto a professora aplica a avaliação individual;</li>
-                            <li data-i18n="sobre_li3">a organização manual dos registros das crianças;</li>
-                            <li data-i18n="sobre_li4">a dificuldade de compartilhar os resultados com os outros
-                                profissionais que atendem crianças nessa fase, como psicólogos, fonoaudiólogos e
-                                psicopedagogos.</li>
-                        </ul>
-                        <p data-i18n="sobre_3">O PNAIC foi descontinuado, mas as avaliações de escrita continuam
-                            fazendo parte do dia a dia das salas de alfabetização.</p>
-
-                        <h3 data-i18n="proposta_titulo">Nossa proposta</h3>
-                        <p data-i18n="proposta_1">Criamos um meio para que as avaliações de escrita, feitas
-                            tradicionalmente no papel, também possam acontecer em um ambiente digital. A especialista
-                            cria as atividades de escrita inicial e o aplicativo registra a escrita à mão da criança. A
-                            atividade pode ser totalmente personalizada, com a voz e as figuras da própria
-                            especialista. Conforme o dispositivo, a criança escreve com o dedo ou com uma caneta de
-                            toque, em mesas digitais, tablets ou celulares.</p>
-                        <p data-i18n="proposta_2">Além do traçado, o CLAT registra os gestos que a criança faz ao ler o
-                            que escreveu, sinais importantes para a avaliação. Ao final da atividade, o aplicativo gera
-                            um relatório parecido com o que as especialistas usam na avaliação com papel e lápis.</p>
-
-                        <div class="video">
-                            <iframe src="https://www.youtube.com/embed/j5WT5cZulZc"
-                                title="Nossa proposta (vídeo)" data-i18n-title="proposta_video_titulo" loading="lazy"
-                                allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                                allowfullscreen></iframe>
+                    <article class="peca peca--azul caminho" id="responsavel" aria-labelledby="caminho-resp">
+                        <div class="caminho__topo">
+                            <img src="images/icone-clat.png" width="64" height="64" alt="">
+                            <div>
+                                <h3 id="caminho-resp" data-i18n="resp_titulo">Para o responsável</h3>
+                                <p class="caminho__app">CLAT</p>
+                            </div>
                         </div>
+                        <ol class="passos">
+                            <li><span class="numero numero--rosa" aria-hidden="true">1</span><span data-i18n="resp_1">Entre com a conta Google do e-mail que a
+                                    professora cadastrou e autorize o uso.</span></li>
+                            <li><span class="numero numero--laranja" aria-hidden="true">2</span><span data-i18n="resp_2">A criança ouve a voz da professora e
+                                    escreve com o dedo ou com uma caneta de toque.</span></li>
+                            <li><span class="numero numero--verde" aria-hidden="true">3</span><span data-i18n="resp_3">A criança lê em voz alta tocando no que
+                                    escreveu. O resultado vai para a professora.</span></li>
+                        </ol>
+                        <a class="loja" href="https://play.google.com/store/apps/details?id=com.clat" target="_blank" rel="noopener" aria-label="Baixar o CLAT na Google Play" data-i18n-aria="badge_clat">
+                                <svg class="loja__icone" viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="#00a0ff" d="M3 2.5 13.2 12 3 21.5z"/><path fill="#00e676" d="M3 2.5 16.4 9 13.2 12z"/><path fill="#ff3d47" d="M3 21.5 16.4 15 13.2 12z"/><path fill="#ffc400" d="M16.4 9 21 12l-4.6 3-3.2-3z"/></svg>
+                                <span><small data-i18n="badge_disponivel">Disponível no</small> Google Play</span>
+                            </a>
+                    </article>
+                </div>
 
-                        <h3 data-i18n="tese_titulo">Tese desenvolvida</h3>
-                        <p data-i18n="tese_texto">O CLAT é resultado da tese de doutorado em Ciência da Computação de
-                            Jaline Mombach, defendida em dezembro de 2022 na Universidade Federal de Goiás.</p>
-                        <p data-i18n="tese_etica">A pesquisa foi aprovada pelo Comitê de Ética em Pesquisa da UFG.</p>
-                        <p><a href="percurso-da-pesquisa.html" data-i18n="tese_percurso">Conhecer o percurso da pesquisa</a></p>
-                        <p><a href="https://repositorio.bc.ufg.br/tede/handle/tede/12568" target="_blank"
-                                rel="noopener" data-i18n="tese_link">Ler a tese no repositório da UFG</a></p>
-                    </div>
+            </div>
+        </section>
+
+        <section id="como-funciona" class="campo campo--rosa">
+            <div class="container">
+                <h2 class="titulo-secao" data-i18n="como_titulo">Do papel para a tela</h2>
+                <p class="secao__lead" data-i18n="como_intro">É assim que a professora avalia a escrita no papel. O
+                    CLAT faz o mesmo no tablet e no celular, e guarda cada parte.</p>
+
+                <div class="peca peca--branca cenas">
+                    <figure class="cena">
+                        <p class="cena__fala" data-i18n="fala_1">— Como você acha que escrevemos PATO?</p>
+                        <img src="images/ditado-cena-1.webp" width="640" height="550" loading="lazy"
+                            alt="A professora fala com o menino, que escreve no papel." data-i18n-alt="alt_cena_1">
+                        <figcaption class="cena__registro cena__registro--azul" data-i18n="registro_1">O CLAT guarda o
+                            traçado</figcaption>
+                    </figure>
+                    <figure class="cena">
+                        <p class="cena__fala" data-i18n="fala_2">— Agora, leia tocando com o dedo no papel.</p>
+                        <div class="cena__arte">
+                            <img src="images/ditado-cena-2.webp" width="540" height="550" loading="lazy"
+                                alt="A mão da criança aponta a palavra PATO na folha e ela lê: pá, tu."
+                                data-i18n-alt="alt_cena_2">
+                            <span class="silaba silaba--1" aria-hidden="true">pá</span>
+                            <span class="silaba silaba--2" aria-hidden="true">tu</span>
+                        </div>
+                        <figcaption class="cena__registro cena__registro--laranja" data-i18n="registro_2">e a leitura,
+                            com a voz e o toque</figcaption>
+                    </figure>
+                    <figure class="cena">
+                        <p class="cena__fala" data-i18n="fala_3">— Ótimo! Fiz “ondinhas” para indicar como você leu.</p>
+                        <img src="images/ditado-cena-3.webp" width="612" height="550" loading="lazy"
+                            alt="A professora desenha ondinhas embaixo de PA e de TO." data-i18n-alt="alt_cena_3">
+                        <figcaption class="cena__registro cena__registro--verde" data-i18n="registro_3">A professora
+                            analisa no CLAT Pro</figcaption>
+                    </figure>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="sobre" class="campo campo--verde">
+            <div class="container sobre">
+                <div class="sobre__texto">
+                    <h2 class="titulo-secao" data-i18n="sobre_titulo">Sobre o projeto</h2>
+                    <p data-i18n="sobre_1">O projeto <span lang="en">Children Literacy Aid Tools</span> (CLAT) usa a
+                        tecnologia para apoiar a alfabetização infantil, em especial a avaliação da escrita.</p>
+                    <p data-i18n="sobre_contexto">A ideia veio da sala de aula. No PNAIC, programa federal de 2012, algumas
+                        redes municipais avaliavam a escrita das crianças a cada bimestre. A professora avaliava uma
+                        criança de cada vez e anotava tudo à mão.</p>
+                    <p class="selo-ufg">
+                        <img src="images/ufg.svg" width="145" height="70" loading="lazy" alt="Universidade Federal de Goiás">
+                        <span data-i18n="inicio_publica">Solução gratuita, resultado de pesquisa de universidade pública.</span>
+                    </p>
+                </div>
+                <figure class="video-bloco">
+                    <a class="video video-yt" href="https://www.youtube.com/watch?v=j5WT5cZulZc" data-yt="j5WT5cZulZc"
+                        target="_blank" rel="noopener">
+                        <img src="https://i.ytimg.com/vi/j5WT5cZulZc/hqdefault.jpg" alt="" width="480" height="360"
+                            loading="lazy">
+                        <span class="video-yt__play" aria-hidden="true"><i class="fas fa-play"></i></span>
+                        <span class="sr-only" data-i18n="proposta_video_titulo">Conheça o projeto CLAT (vídeo)</span>
+                    </a>
+                    <figcaption class="legenda-video" data-i18n="proposta_video_legenda">Conheça o projeto CLAT</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section id="pesquisa" class="campo campo--branco">
+            <div class="container">
+                <h2 class="titulo-secao" id="percurso" data-i18n="percurso_titulo">Percurso da pesquisa</h2>
+                <p class="secao__lead" data-i18n="percurso_intro">Como avaliar a escrita inicial a distância e
+                    ainda observar o traçado e o modo como a criança lê o que escreveu? Essa pergunta orientou a
+                    pesquisa de doutorado de Jaline Mombach, no Instituto de Informática da Universidade Federal de
+                    Goiás (UFG), sob orientação de Fabrizzio Soares.</p>
+
+                <div class="pesquisa">
+                    <ol class="percurso">
+                        <li class="percurso__etapa">
+                            <h3 class="percurso__nome" data-i18n="percurso_investigacao_titulo">O que a avaliação em
+                                papel mostra</h3>
+                            <p class="percurso__resumo" data-i18n="percurso_resumo_1">A pesquisa partiu da avaliação em papel e, em 2020, ouviu 104 profissionais da alfabetização e 119 responsáveis.</p>
+                            <details class="percurso__mais">
+                                <summary data-i18n="ler_mais">Ler mais</summary>
+                                <p data-i18n="percurso_investigacao">Quando a criança lê apontando para o que escreveu, a
+                                professora consegue observar como ela relaciona o que fala ao que registrou no papel. A
+                                pesquisa começou pelo estudo dessa prática e pelo mapeamento das ferramentas digitais
+                                existentes. Com o fechamento das escolas em 2020, dois questionários on-line ouviram 104
+                                profissionais da alfabetização e 119 responsáveis por crianças de 4 a 7 anos.</p>
+                            </details>
+                            <p class="percurso__rotulo" data-i18n="confira">Veja a síntese de cada questionário:</p>
+                            <ul class="percurso__links">
+                                <li><a href="resultado_professores.html" hreflang="pt-BR"
+                                        data-i18n="pesquisa_link_prof">Questionário com profissionais</a></li>
+                                <li><a href="resultado_pais.html" hreflang="pt-BR" data-i18n="pesquisa_link_pais">Questionário
+                                        com mães, pais ou responsáveis</a></li>
+                            </ul>
+                        </li>
+                        <li class="percurso__etapa">
+                            <h3 class="percurso__nome" data-i18n="percurso_desenvolvimento_titulo">Do protótipo aos dois
+                                aplicativos</h3>
+                            <p class="percurso__resumo" data-i18n="percurso_resumo_2">Do primeiro protótipo, com voz sintetizada, aos dois aplicativos: o CLAT Pro, com a voz e as figuras da professora, e o CLAT, para a criança.</p>
+                            <details class="percurso__mais">
+                                <summary data-i18n="ler_mais">Ler mais</summary>
+                                <p data-i18n="percurso_desenvolvimento_1">A pesquisa adotou a <span lang="en">Design Science
+                                    Research</span> para investigar o problema, desenvolver soluções e avaliá-las com os
+                                públicos envolvidos. No primeiro protótipo, o tablet ditava palavras com voz sintetizada.
+                                O retorno das professoras mostrou a necessidade de adaptar o conteúdo e as instruções às
+                                práticas de cada turma.</p>
+                            <p data-i18n="percurso_desenvolvimento_2">No CLAT Pro, as professoras passaram a poder criar
+                                atividades com suas próprias gravações e imagens. No CLAT, a criança escreve com o dedo
+                                ou com uma caneta de toque e lê em voz alta. O aplicativo registra o traçado, a voz e os
+                                gestos da leitura para a professora analisar.</p>
+                            </details>
+                        </li>
+                        <li class="percurso__etapa">
+                            <h3 class="percurso__nome" data-i18n="percurso_avaliacao_titulo">Testes com crianças e
+                                avaliação nas escolas</h3>
+                            <p class="percurso__resumo" data-i18n="percurso_resumo_3">92 crianças e seis professoras, em sete turmas de três instituições, usaram os aplicativos. As seis professoras conseguiram avaliar a escrita inicial.</p>
+                            <details class="percurso__mais">
+                                <summary data-i18n="ler_mais">Ler mais</summary>
+                                <p data-i18n="percurso_avaliacao_1">No teste de conceito, oito crianças de 4 a 7 anos
+                                fizeram o mesmo ditado em papel, no tablet com o dedo e no tablet com caneta de toque. A
+                                caneta foi a opção preferida nesse teste. Nas escolas, algumas crianças alternaram entre
+                                a caneta e o dedo.</p>
+                            <p data-i18n="percurso_avaliacao_2">A etapa nas escolas reuniu 92 crianças e seis
+                                professoras em sete turmas de três instituições. As professoras prepararam as atividades
+                                e depois analisaram no aplicativo a escrita e a leitura das crianças. Nas entrevistas, as
+                                seis afirmaram que conseguiram avaliar a escrita inicial com os registros disponíveis.</p>
+                            </details>
+                        </li>
+                        <li class="percurso__etapa">
+                            <h3 class="percurso__nome" data-i18n="percurso_fontes_titulo">Tese e estudo de caso</h3>
+                            <p class="percurso__resumo" data-i18n="percurso_resumo_4">A tese foi defendida em dezembro de 2022 na UFG.</p>
+                            <details class="percurso__mais">
+                                <summary data-i18n="ler_mais">Ler mais</summary>
+                                <p data-i18n="percurso_defesa">A tese foi defendida em 21 de dezembro de 2022 na UFG. A seção
+                                4.2 registra a aprovação ética, e os capítulos 7 e 8 descrevem os testes com crianças e
+                                a avaliação nas escolas.</p>
+                            </details>
+                            <ul class="percurso__links">
+                                <li><a href="https://repositorio.bc.ufg.br/tede/items/a95acd0b-3a2b-434a-85d0-bef48d0669b3"
+                                        target="_blank" rel="noopener" hreflang="pt-BR" data-i18n="tese_link">Ler a tese
+                                        no repositório da UFG</a></li>
+                                <li><a href="https://jalinegm.github.io/projetos/clat/" target="_blank" rel="noopener"
+                                        hreflang="pt-BR" data-i18n="percurso_portfolio">Ver o estudo de caso completo no
+                                        portfólio de Jaline Mombach</a></li>
+                            </ul>
+                        </li>
+                    </ol>
+
+                    <aside class="peca peca--amarela etica" id="etica" aria-labelledby="etica-titulo">
+                        <h3 class="etica__titulo" id="etica-titulo"><i class="fas fa-clipboard-check"
+                                aria-hidden="true"></i> <span data-i18n="percurso_etica_titulo">Aprovação ética</span>
+                        </h3>
+                        <p data-i18n="percurso_etica">O Comitê de Ética em Pesquisa da UFG (CEP/UFG) aprovou a
+                            pesquisa pelo parecer nº&nbsp;3.914.923, registrado na Plataforma Brasil sob o
+                            CAAE 27555419.2.0000.5083. As professoras participantes e os responsáveis legais
+                            pelas crianças assinaram os respectivos termos de consentimento.</p>
+                        <p data-i18n-html="etica_conferir">Para conferir, consulte o CAAE na <a
+                                href="https://plataformabrasil.saude.gov.br/" target="_blank" rel="noopener"
+                                hreflang="pt-BR">Plataforma Brasil</a> ou a seção 4.2 da tese. Os dados de quem
+                            usa os aplicativos hoje seguem a <a href="privacidade.html" hreflang="pt-BR">Política de
+                                Privacidade</a>.</p>
+                    </aside>
                 </div>
             </div>
         </section>
 
-        <section id="equipe" class="container-fluid">
-            <div class="container pt-5">
-                <h2 class="h1 text-center" data-i18n="equipe_titulo">Equipe</h2>
-
-                <div class="row text-center justify-content-center" style="margin-top:2em;">
-                    <div class="col-lg-3 col-md-6 mb-lg-0 mb-5">
-                        <img src="images/fabrizzio.png" alt="" width="150" height="150" loading="lazy"
-                            class="img-thumbnail rounded-circle">
-                        <p class="nomes">Dr. Fabrizzio Alphonsus Alves M. Nunes Soares</p>
-                        <p data-i18n="papel_orientador">Professor orientador</p>
-                        <hr>
-                        <small><i class="fa fa-envelope" aria-hidden="true"></i>&nbsp; <a
-                                href="mailto:fabrizzio@ufg.br">fabrizzio@ufg.br</a></small>
-                    </div>
-
-                    <div class="col-lg-3 col-md-6 mb-lg-0 mb-5">
-                        <img src="images/julio.jpeg" alt="" width="150" height="150" loading="lazy"
-                            class="img-thumbnail rounded-circle">
-                        <p class="nomes">Julio Cesar Freitas B. Moraes</p>
-                        <p data-i18n="papel_discente">Discente</p>
-                        <hr>
-                        <small><i class="fa fa-envelope" aria-hidden="true"></i>&nbsp; <a
-                                href="mailto:juliofreitas@discente.ufg.br">juliofreitas@discente.ufg.br</a></small>
-                    </div>
-
-                    <div class="col-lg-3 col-md-6 mb-lg-0 mb-5">
-                        <img src="images/mariaAlice.jpeg" alt="" width="150" height="150" loading="lazy"
-                            class="img-thumbnail rounded-circle">
-                        <p class="nomes">Dra. Maria Alice de Sousa Carvalho Rocha</p>
-                        <p data-i18n="papel_colaboradora">Professora colaboradora</p>
-                        <hr>
-                        <small><i class="fa fa-envelope" aria-hidden="true"></i>&nbsp; <a
-                                href="mailto:maria.carvalho@ufg.br">maria.carvalho@ufg.br</a></small>
-                    </div>
-
-                    <div class="col-lg-3 col-md-6 mb-lg-0 mb-5">
-                        <img src="images/jaline.jpeg" alt="" width="150" height="150" loading="lazy"
-                            class="img-thumbnail rounded-circle">
-                        <p class="nomes">Jaline Gonçalves Mombach</p>
-                        <p data-i18n="papel_egressa">Egressa</p>
-                        <hr>
-                        <small><i class="fa fa-envelope" aria-hidden="true"></i>&nbsp; <a
-                                href="mailto:jaline.mombach@discente.ufg.br">jaline.mombach@discente.ufg.br</a></small>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <div class="container-fluid bg-light py-4">
-            <h2 class="h1 text-center margin__baixo" data-i18n="apoio_titulo">Apoio</h2>
-            <ul class="list-unstyled d-flex flex-wrap justify-content-center align-items-center mb-0">
-                <li><img class="logo__imagem" src="images/Logo_PixelLab_header.png" alt="PixelLab" loading="lazy"></li>
-                <li><a href="https://cepae.ufg.br/" target="_blank" rel="noopener"><img class="logo__imagem"
-                            src="images/cepae.png" alt="CEPAE/UFG" loading="lazy"></a></li>
-                <li><a href="https://www.instagram.com/emefchacaradasflores/" target="_blank" rel="noopener"><img
-                            class="logo__imagem" src="images/logoChacara.png" alt="EMEF Chácara das Flores"
-                            loading="lazy"></a></li>
-                <li><a href="https://www.facebook.com/profile.php?id=1445211479048596" target="_blank"
-                        rel="noopener"><img class="logo__imagem" src="images/centroPiaget.png" alt="Centro Piaget"
-                            loading="lazy"></a></li>
-                <li><a href="https://inf.ufg.br/" target="_blank" rel="noopener"><img class="logo__imagem"
-                            src="images/inf.png" alt="Instituto de Informática da UFG" loading="lazy"></a></li>
-                <li><a href="https://www.iffarroupilha.edu.br/" target="_blank" rel="noopener"><img
-                            class="logo__imagem" src="images/iffar.png" alt="Instituto Federal Farroupilha"
-                            loading="lazy"></a></li>
-            </ul>
-        </div>
-
-        <section class="container-fluid mx-auto" id="pesquisa">
-            <div class="container areasColor">
-                <div class="row border rounded areaBranca p-md-5 pt-5">
-                    <div class="col">
-                        <h2 class="h1" data-i18n="pesquisa_titulo">Pesquisas 2020</h2>
-                        <p data-i18n="pesquisa_1">De abril a junho de 2020, fizemos duas pesquisas on-line. Uma ouviu
-                            mães, pais e responsáveis por crianças de 4 a 7 anos sobre o ensino remoto na pandemia de
-                            COVID-19. A outra ouviu profissionais que trabalham com crianças em alfabetização, para
-                            entender como são feitas as atividades e as avaliações de escrita.</p>
-
-                        <p class="nomes" data-i18n="confira">Confira a síntese das pesquisas:</p>
-                        <ul class="list-unstyled">
-                            <li><i class="fas fa-mouse iconeLink" aria-hidden="true"></i><a
-                                    href="resultado_professores.html" hreflang="pt-BR" class="pesquisas"
-                                    data-i18n="pesquisa_link_prof">Pesquisa com profissionais</a></li>
-                            <li><i class="fas fa-mouse iconeLink" aria-hidden="true"></i><a href="resultado_pais.html"
-                                    hreflang="pt-BR" class="pesquisas" data-i18n="pesquisa_link_pais">Pesquisa com mães, pais ou
-                                    responsáveis</a></li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="publicacoes" class="container-fluid">
-            <div class="container pt-5">
-                <h2 class="h1" data-i18n="publicacoes_titulo">Publicações</h2>
+        <section id="publicacoes" class="campo campo--azul">
+            <div class="container">
+                <h2 class="titulo-secao" data-i18n="publicacoes_titulo">Publicações</h2>
                 <ul class="listas">
                     <li lang="pt-BR">
                         MOMBACH, J. G. <strong>CLAT: arcabouço conceitual e ferramenta de apoio à avaliação da escrita
@@ -308,236 +359,284 @@
                         International). 2021. DOI: <a href="https://doi.org/10.1007/978-3-030-77889-7_7"
                             target="_blank" rel="noopener">10.1007/978-3-030-77889-7_7</a>
                     </li>
-                    <li>
-                        MOMBACH, Jaline; SOARES, Fabrizzio. <strong>Aplicativo para sondagem de hipótese de escrita
-                            infantil remota</strong>. In: Workshop de Ferramentas e Aplicações – Simpósio Brasileiro de
-                        Sistemas Multimídia e Web (WebMedia). 2020. URL: <a
-                            href="https://sol.sbc.org.br/index.php/webmedia_estendido/article/view/13072"
-                            target="_blank" rel="noopener">sol.sbc.org.br/index.php/webmedia_estendido/article/view/13072</a>
-                    </li>
-                    <li lang="en">
-                        MOMBACH, Jaline; FONSECA, Afonso; NASCIMENTO, Thamer; RODRIGUES, Welington; GRESSLER,
-                        Henrique; ROSSI, Fábio; SOARES, Fabrizzio. <strong>A new approach to performing paper-based
-                            children's spelling tests on mobile devices</strong>. In: IEEE International Conference on
-                        Systems, Man and Cybernetics (SMC). 2020. DOI: <a
-                            href="https://doi.org/10.1109/SMC42975.2020.9283341" target="_blank"
-                            rel="noopener">10.1109/SMC42975.2020.9283341</a>
-                    </li>
-                    <li lang="en">
-                        MOMBACH, Jaline; ROSSI, Fábio; FERREIRA, Cristiane; FELIX, Juliana; SOARES, Fabrizzio.
-                        <strong>Remote Assessing Children’s Handwriting Spelling on Mobile Devices</strong>. In: IEEE
-                        44th Annual Computer Software and Applications Conference (COMPSAC). 2020. DOI: <a
-                            href="https://doi.org/10.1109/COMPSAC48688.2020.00-80" target="_blank"
-                            rel="noopener">10.1109/COMPSAC48688.2020.00-80</a>
-                    </li>
-                    <li lang="en">
-                        MOMBACH, Jaline; FERREIRA, Cristiane; FELIX, Juliana; SALVINI, Rogerio; SOARES, Fabrizzio.
-                        <strong>Mirrored and Rotated Letters in Children Spellings: An Automatic Analysis
-                            Approach</strong>. In: IEEE Canadian Conference of Electrical and Computer Engineering
-                        (CCECE). 2020. DOI: <a href="https://doi.org/10.1109/CCECE47787.2020.9255765" target="_blank"
-                            rel="noopener">10.1109/CCECE47787.2020.9255765</a>
-                    </li>
-                    <li lang="en">
-                        MOMBACH, Jaline; SOUZA, Paulo Silas; SOARES, Fabrizzio; ROSSI, Fabio; FERRETO, Tiago; LEAL,
-                        Lara. <strong>An approach for children's emergent literacy adaptive activities</strong>. In:
-                        Brazilian Symposium on Computers in Education (Simpósio Brasileiro de Informática na Educação –
-                        SBIE). 2019. p. 489. DOI: <a href="https://doi.org/10.5753/cbie.sbie.2019.489" target="_blank"
-                            rel="noopener">10.5753/cbie.sbie.2019.489</a>
-                    </li>
                 </ul>
+                <details class="mais">
+                    <summary data-i18n="publicacoes_mais">Ver as outras 5 publicações</summary>
+                    <ul class="listas">
+                        <li>
+                            MOMBACH, Jaline; SOARES, Fabrizzio. <strong>Aplicativo para sondagem de hipótese de escrita
+                                infantil remota</strong>. In: Workshop de Ferramentas e Aplicações – Simpósio Brasileiro de
+                            Sistemas Multimídia e Web (WebMedia). 2020. URL: <a
+                                href="https://sol.sbc.org.br/index.php/webmedia_estendido/article/view/13072"
+                                target="_blank" rel="noopener">sol.sbc.org.br/index.php/webmedia_estendido/article/view/13072</a>
+                        </li>
+                        <li lang="en">
+                            MOMBACH, Jaline; FONSECA, Afonso; NASCIMENTO, Thamer; RODRIGUES, Welington; GRESSLER,
+                            Henrique; ROSSI, Fábio; SOARES, Fabrizzio. <strong>A new approach to performing paper-based
+                                children's spelling tests on mobile devices</strong>. In: IEEE International Conference on
+                            Systems, Man and Cybernetics (SMC). 2020. DOI: <a
+                                href="https://doi.org/10.1109/SMC42975.2020.9283341" target="_blank"
+                                rel="noopener">10.1109/SMC42975.2020.9283341</a>
+                        </li>
+                        <li lang="en">
+                            MOMBACH, Jaline; ROSSI, Fábio; FERREIRA, Cristiane; FELIX, Juliana; SOARES, Fabrizzio.
+                            <strong>Remote Assessing Children’s Handwriting Spelling on Mobile Devices</strong>. In: IEEE
+                            44th Annual Computer Software and Applications Conference (COMPSAC). 2020. DOI: <a
+                                href="https://doi.org/10.1109/COMPSAC48688.2020.00-80" target="_blank"
+                                rel="noopener">10.1109/COMPSAC48688.2020.00-80</a>
+                        </li>
+                        <li lang="en">
+                            MOMBACH, Jaline; FERREIRA, Cristiane; FELIX, Juliana; SALVINI, Rogerio; SOARES, Fabrizzio.
+                            <strong>Mirrored and Rotated Letters in Children Spellings: An Automatic Analysis
+                                Approach</strong>. In: IEEE Canadian Conference of Electrical and Computer Engineering
+                            (CCECE). 2020. DOI: <a href="https://doi.org/10.1109/CCECE47787.2020.9255765" target="_blank"
+                                rel="noopener">10.1109/CCECE47787.2020.9255765</a>
+                        </li>
+                        <li lang="en">
+                            MOMBACH, Jaline; SOUZA, Paulo Silas; SOARES, Fabrizzio; ROSSI, Fabio; FERRETO, Tiago; LEAL,
+                            Lara. <strong>An approach for children's emergent literacy adaptive activities</strong>. In:
+                            Brazilian Symposium on Computers in Education (Simpósio Brasileiro de Informática na Educação –
+                            SBIE). 2019. p. 489. DOI: <a href="https://doi.org/10.5753/cbie.sbie.2019.489" target="_blank"
+                                rel="noopener">10.5753/cbie.sbie.2019.489</a>
+                        </li>
+                </ul>
+                </details>
 
-                <h2 class="h1" data-i18n="premio_titulo">Premiação</h2>
-                <ul class="listas">
-                    <li>
-                        <p class="negrito" data-i18n="premio_texto">Melhor trabalho do V Prêmio Luiz Fernando de
-                            Computação, oferecido pela Comissão Especial da SBC para Sistemas Multimídia e Web
-                            (CE-WebMedia)</p>
-                        <span lang="pt-BR">MOMBACH, Jaline; SOARES, Fabrizzio. Aplicativo para sondagem de hipótese de escrita infantil
+                <h3 class="subtitulo" data-i18n="premio_titulo">Premiação</h3>
+                <div class="peca peca--amarela premio">
+                    <p class="negrito" data-i18n="premio_texto">Melhor trabalho do V Prêmio Luiz Fernando de
+                        Computação, oferecido pela Comissão Especial da SBC para Sistemas Multimídia e Web
+                        (CE-WebMedia)</p>
+                    <p class="premio__trabalho"><span lang="pt-BR">MOMBACH, Jaline; SOARES, Fabrizzio. Aplicativo para sondagem de hipótese de escrita infantil
                         remota. In: Workshop de Ferramentas e Aplicações – Simpósio Brasileiro de Sistemas Multimídia e
                         Web (WebMedia). 2020. URL: <a
                             href="https://sol.sbc.org.br/index.php/webmedia_estendido/article/view/13072"
-                            target="_blank" rel="noopener">sol.sbc.org.br/index.php/webmedia_estendido/article/view/13072</a></span>
+                            target="_blank" rel="noopener">sol.sbc.org.br/index.php/webmedia_estendido/article/view/13072</a></span></p>
+                </div>
+
+                <h3 class="subtitulo" data-i18n="apresentacoes_titulo">Apresentações</h3>
+                <div class="apresentacoes">
+                    <!-- Unlisted video with embedding disabled: a cover that opens YouTube. -->
+                    <figure class="video-bloco">
+                        <a class="video video-capa" href="https://www.youtube.com/watch?v=pWKjXw5ZshA&amp;t=824s"
+                            target="_blank" rel="noopener">
+                            <img class="video-capa__arte" src="images/ditado-cena-1.webp" alt="" width="640" height="550" loading="lazy">
+                            <span class="video-capa__play" aria-hidden="true"><i class="fas fa-play"></i></span>
+                            <span class="video-capa__titulo" data-i18n="capa_defesa_titulo">Defesa de doutorado</span>
+                            <span class="video-capa__info" data-i18n="capa_defesa_info">Jaline Mombach · PPGCC-UFG ·
+                                21/12/2022</span>
+                            <span class="video-capa__acao"><i class="fab fa-youtube" aria-hidden="true"></i> <span
+                                    data-i18n="capa_assistir">Assistir no YouTube</span></span>
+                        </a>
+                        <figcaption class="legenda-video" data-i18n="video_defesa">Defesa de doutorado, PPGCC-UFG, 2022</figcaption>
+                    </figure>
+                    <figure class="video-bloco">
+                        <a class="video video-yt" href="https://www.youtube.com/watch?v=Lypk4rm9GGA" data-yt="Lypk4rm9GGA"
+                            target="_blank" rel="noopener">
+                            <img src="https://i.ytimg.com/vi/Lypk4rm9GGA/hqdefault.jpg" alt="" width="480" height="360"
+                                loading="lazy">
+                            <span class="video-yt__play" aria-hidden="true"><i class="fas fa-play"></i></span>
+                            <span class="sr-only" data-i18n="apps_video_titulo">Conheça o CLAT Pro (vídeo)</span>
+                        </a>
+                        <figcaption class="legenda-video" data-i18n="apps_video_legenda">Conheça o CLAT Pro</figcaption>
+                    </figure>
+                    <figure class="video-bloco">
+                        <a class="video video-yt" href="https://www.youtube.com/watch?v=ZzlKcupqrOY" data-yt="ZzlKcupqrOY" target="_blank"
+                            rel="noopener">
+                            <img src="https://i.ytimg.com/vi/ZzlKcupqrOY/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+                            <span class="video-yt__play" aria-hidden="true"><i class="fas fa-play"></i></span>
+                            <span class="sr-only" data-i18n="video_webmedia_titulo">Final do Prêmio Luiz Fernando, WebMedia 2020 (vídeo)</span>
+                        </a>
+                        <figcaption class="legenda-video" data-i18n="video_webmedia">Final do Prêmio Luiz Fernando, WebMedia 2020</figcaption>
+                    </figure>
+                    <figure class="video-bloco">
+                        <a class="video video-yt" href="https://www.youtube.com/watch?v=rhJfAalpa2U" data-yt="rhJfAalpa2U" target="_blank"
+                            rel="noopener">
+                            <img src="https://i.ytimg.com/vi/rhJfAalpa2U/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+                            <span class="video-yt__play" aria-hidden="true"><i class="fas fa-play"></i></span>
+                            <span class="sr-only" data-i18n="video_idc_titulo">Apresentação no IDC 2022 (vídeo)</span>
+                        </a>
+                        <figcaption class="legenda-video" data-i18n="video_idc">Interaction Design and Children (IDC), 2022</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section id="equipe" class="campo campo--branco">
+            <div class="container">
+                <h2 class="titulo-secao" data-i18n="equipe_titulo">Equipe</h2>
+                <ul class="equipe">
+                    <li class="pessoa">
+                        <img src="images/fabrizzio.png" alt="" width="150" height="150" loading="lazy">
+                        <div>
+                            <p class="pessoa__nome">Dr. Fabrizzio Alphonsus Alves M. Nunes Soares</p>
+                            <p class="pessoa__papel" data-i18n="papel_orientador">Professor orientador</p>
+                            <a class="pessoa__email" href="mailto:fabrizzio@ufg.br">fabrizzio@ufg.br</a>
+                        </div>
+                    </li>
+                    <li class="pessoa">
+                        <img src="images/julio.jpeg" alt="" width="150" height="150" loading="lazy">
+                        <div>
+                            <p class="pessoa__nome">Julio Cesar Freitas B. Moraes</p>
+                            <p class="pessoa__papel" data-i18n="papel_discente">Estudante</p>
+                            <a class="pessoa__email" href="mailto:juliofreitas@discente.ufg.br">juliofreitas@discente.ufg.br</a>
+                        </div>
+                    </li>
+                    <li class="pessoa">
+                        <img src="images/mariaAlice.jpeg" alt="" width="150" height="150" loading="lazy">
+                        <div>
+                            <p class="pessoa__nome">Dra. Maria Alice de Sousa Carvalho Rocha</p>
+                            <p class="pessoa__papel" data-i18n="papel_colaboradora">Professora colaboradora</p>
+                            <a class="pessoa__email" href="mailto:maria.carvalho@ufg.br">maria.carvalho@ufg.br</a>
+                        </div>
+                    </li>
+                    <li class="pessoa">
+                        <img src="images/jaline.jpeg" alt="" width="150" height="150" loading="lazy">
+                        <div>
+                            <p class="pessoa__nome">Jaline Gonçalves Mombach</p>
+                            <p class="pessoa__papel" data-i18n="papel_egressa">Egressa do Doutorado</p>
+                            <a class="pessoa__email" href="mailto:jaline.mombach@egresso.ufg.br">jaline.mombach@egresso.ufg.br</a>
+                        </div>
                     </li>
                 </ul>
 
-                <h2 class="h1" data-i18n="apresentacoes_titulo">Apresentações</h2>
-                <!-- Unlisted video with embedding disabled: a cover that opens YouTube. -->
-                <a class="video video-capa" href="https://www.youtube.com/watch?v=pWKjXw5ZshA&amp;t=824s"
-                    target="_blank" rel="noopener">
-                    <span class="video-capa__play" aria-hidden="true"><i class="fas fa-play"></i></span>
-                    <span class="video-capa__titulo" data-i18n="capa_defesa_titulo">Defesa de doutorado</span>
-                    <span class="video-capa__info" data-i18n="capa_defesa_info">Jaline Mombach · PPGCC-UFG · 21/12/2022</span>
-                    <span class="video-capa__acao"><i class="fab fa-youtube" aria-hidden="true"></i> <span
-                            data-i18n="capa_assistir">Assistir no YouTube</span></span>
-                </a>
-                <p class="legenda-video" data-i18n="video_defesa">Defesa de doutorado, PPGCC-UFG, 2022</p>
-                <div class="video">
-                    <iframe src="https://www.youtube.com/embed/ZzlKcupqrOY"
-                        title="Final do Prêmio Luiz Fernando, WebMedia 2020 (vídeo)"
-                        data-i18n-title="video_webmedia_titulo" loading="lazy"
-                        allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                        allowfullscreen></iframe>
-                </div>
-                <p class="legenda-video" data-i18n="video_webmedia">Final do Prêmio Luiz Fernando, WebMedia 2020</p>
-                <div class="video">
-                    <iframe src="https://www.youtube.com/embed/rhJfAalpa2U"
-                        title="Apresentação no IDC 2022 (vídeo)" data-i18n-title="video_idc_titulo" loading="lazy"
-                        allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                        allowfullscreen></iframe>
-                </div>
-                <p class="legenda-video" data-i18n="video_idc">Interaction Design and Children (IDC), 2022</p>
+                <h3 class="subtitulo" id="apoio" data-i18n="apoio_titulo">Apoio</h3>
+                <ul class="apoio">
+                    <li><img class="logo__imagem" src="images/Logo_PixelLab_header.png" alt="PixelLab" loading="lazy"></li>
+                    <li><a href="https://cepae.ufg.br/" target="_blank" rel="noopener"><img class="logo__imagem"
+                                src="images/cepae.png" alt="CEPAE/UFG" loading="lazy"></a></li>
+                    <li><a href="https://www.instagram.com/emefchacaradasflores/" target="_blank" rel="noopener"><img
+                                class="logo__imagem" src="images/logoChacara.png" alt="EMEF Chácara das Flores"
+                                loading="lazy"></a></li>
+                    <li><a href="https://www.facebook.com/profile.php?id=1445211479048596" target="_blank"
+                            rel="noopener"><img class="logo__imagem" src="images/centroPiaget.png" alt="Centro Piaget"
+                                loading="lazy"></a></li>
+                    <li><a href="https://inf.ufg.br/" target="_blank" rel="noopener"><img class="logo__imagem"
+                                src="images/inf.png" alt="Instituto de Informática da UFG" loading="lazy"></a></li>
+                    <li><a href="https://www.iffarroupilha.edu.br/" target="_blank" rel="noopener"><img
+                                class="logo__imagem" src="images/iffar.png" alt="Instituto Federal Farroupilha"
+                                loading="lazy"></a></li>
+                </ul>
             </div>
         </section>
 
-        <section class="container-fluid mx-auto" id="midia">
-            <div class="container areasColor">
-                <div class="row border rounded areaBranca p-md-5 pt-5">
-                    <div class="col">
-                        <h2 class="h1" data-i18n="midia_titulo">Na Mídia</h2>
-                        <ul class="noticias">
-                            <li class="noticia">
-                                <img src="images/educamais.jpeg" alt="" width="96" height="72" loading="lazy">
-                                <div>
-                                    <p class="noticia__fonte">Educa Mais Brasil · 2022</p>
-                                    <a class="noticia__titulo" hreflang="pt-BR" data-i18n="midia_educamais"
-                                        href="https://www.educamaisbrasil.com.br/educacao/noticias/pesquisadores-da-ufg-criam-tecnologia-que-ajuda-alfabetizacao-de-criancas"
-                                        target="_blank" rel="noopener">Pesquisadores da UFG criam tecnologia que
-                                        ajuda alfabetização de crianças</a>
-                                </div>
-                            </li>
-                            <li class="noticia">
-                                <img src="images/mundoUfg.png" alt="" width="96" height="72" loading="lazy">
-                                <div>
-                                    <p class="noticia__fonte" data-i18n="midia_mundo_fonte">Mundo UFG · vídeo</p>
-                                    <a class="noticia__titulo" hreflang="pt-BR" data-i18n="midia_mundo"
-                                        href="https://www.youtube.com/watch?v=6YPI_AGw2b8"
-                                        target="_blank" rel="noopener">Entrevista com o Prof. Dr. Fabrizzio Soares e a
-                                        estudante Jaline Mombach sobre o projeto CLAT</a>
-                                </div>
-                            </li>
-                            <li class="noticia">
-                                <img src="images/cnNoticias.png" alt="" width="96" height="72" loading="lazy">
-                                <div>
-                                    <p class="noticia__fonte">Canção Nova Notícias</p>
-                                    <a class="noticia__titulo" hreflang="pt-BR" data-i18n="midia_cancao"
-                                        href="https://noticias.cancaonova.com/brasil/pesquisadores-criam-programa-que-ajuda-na-alfabetizacao-de-criancas/"
-                                        target="_blank" rel="noopener">Pesquisadores criam programa que ajuda na
-                                        alfabetização de crianças</a>
-                                </div>
-                            </li>
-                            <li class="noticia">
-                                <img src="images/noticia_inf.png" alt="" width="96" height="72" loading="lazy">
-                                <div>
-                                    <p class="noticia__fonte">UFG · 2020</p>
-                                    <a class="noticia__titulo" hreflang="pt-BR" data-i18n="midia_ufg"
-                                        href="https://ufg.br/n/136840-app-criado-por-estudante-do-inf-e-premiado-no-web-media-2020"
-                                        target="_blank" rel="noopener">App criado por estudante do INF é premiado no
-                                        WebMedia 2020</a>
-                                </div>
-                            </li>
-                            <li class="noticia">
-                                <img src="images/capas_site_inf_.png" alt="" width="96" height="72" loading="lazy">
-                                <div>
-                                    <p class="noticia__fonte">INF-UFG · 2020</p>
-                                    <a class="noticia__titulo" hreflang="pt-BR" data-i18n="midia_inf_premio"
-                                        href="https://inf.ufg.br/n/136746-projeto-de-doutorado-de-aluna-do-instituto-de-informatica-da-ufg-recebe-premio-lf-no-web-media-2020"
-                                        target="_blank" rel="noopener">Projeto de doutorado de aluna do Instituto de
-                                        Informática da UFG recebe prêmio LF no WebMedia 2020</a>
-                                </div>
-                            </li>
-                            <li class="noticia">
-                                <img src="images/programa_cet.svg" alt="" width="96" height="72" loading="lazy">
-                                <div>
-                                    <p class="noticia__fonte" data-i18n="midia_radio_fonte">Rádio Gov (EBC) · áudio · 2020</p>
-                                    <a class="noticia__titulo" hreflang="pt-BR" data-i18n="midia_radio"
-                                        href="https://radiogov.ebc.com.br/programas/ciencia-e-tecnologia/13-07-20-beatriz-evaristo-c-t-ferramenta-alfabetizacao.mp3"
-                                        target="_blank" rel="noopener">Pesquisadora da UFG cria ferramenta para avaliar
-                                        o desenvolvimento da escrita de alunos em alfabetização</a>
-                                </div>
-                            </li>
-                            <li class="noticia">
-                                <img src="https://files.cercomp.ufg.br/weby/up/1218/o/20190215_141719_(1).jpg" alt=""
-                                    width="96" height="72" loading="lazy">
-                                <div>
-                                    <p class="noticia__fonte">INF-UFG · 2019</p>
-                                    <a class="noticia__titulo" hreflang="pt-BR" data-i18n="midia_inf_prototipo"
-                                        href="https://inf.ufg.br/n/127164-doutoranda-do-inf-ufg-cria-prototipo-para-auxiliar-na-alfabetizacao-de-criancas"
-                                        target="_blank" rel="noopener">Doutoranda do INF-UFG cria protótipo para
-                                        auxiliar na alfabetização de crianças</a>
-                                </div>
-                            </li>
-                            <li class="noticia">
-                                <img src="https://files.cercomp.ufg.br/weby/up/243/o/Inf_UFG.png" alt="" width="96"
-                                    height="72" loading="lazy">
-                                <div>
-                                    <p class="noticia__fonte">Jornal UFG · 2019</p>
-                                    <a class="noticia__titulo" hreflang="pt-BR" data-i18n="midia_jornal"
-                                        href="https://jornal.ufg.br/n/127223-pesquisa-da-ufg-cria-tecnologia-para-auxiliar-na-alfabetizacao-de-criancas"
-                                        target="_blank" rel="noopener">Pesquisa da UFG cria tecnologia para auxiliar
-                                        na alfabetização de crianças</a>
-                                </div>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="container areasColor mx-auto" id="contato">
-            <div class="row areaBranca d-flex justify-content-center">
-                <div class="col post">
-                    <!-- GitHub Pages has no form backend: the form opens the visitor's e-mail app. -->
-                    <form name="contato" class="formulario"
-                        onsubmit="event.preventDefault(); window.location.href = 'mailto:clat.suporte@gmail.com?subject=' + encodeURIComponent('Contato pelo site do CLAT') + '&body=' + encodeURIComponent(this.mensagem.value + String.fromCharCode(10, 10) + this.email.value);">
-                        <div class="card rounded-0">
-                            <h2 class="titulo text-center" data-i18n="contato_titulo">Envie-nos uma mensagem</h2>
-                            <div class="card-body">
-                                <div class="form-group">
-                                    <label for="campo-email" data-i18n="campo_email">Seu e-mail</label>
-                                    <div class="input-group">
-                                        <div class="input-group-prepend">
-                                            <div class="input-group-text"><i class="fa fa-envelope azul"
-                                                    aria-hidden="true"></i></div>
-                                        </div>
-                                        <input type="email" class="form-control" id="campo-email" name="email"
-                                            autocomplete="email" required>
-                                    </div>
-                                </div>
-
-                                <div class="form-group">
-                                    <label for="campo-mensagem" data-i18n="campo_mensagem">Mensagem</label>
-                                    <div class="input-group">
-                                        <div class="input-group-prepend">
-                                            <div class="input-group-text"><i class="fa fa-comment azul"
-                                                    aria-hidden="true"></i></div>
-                                        </div>
-                                        <textarea class="form-control" id="campo-mensagem" name="mensagem" rows="4"
-                                            required></textarea>
-                                    </div>
-                                </div>
-
-                                <div class="text-center">
-                                    <button type="submit" class="btn fundo__azul btn-block rounded-0 py-2"
-                                        data-i18n="enviar">Enviar</button>
-                                </div>
-                                <p class="nota" data-i18n="enviar_ajuda">O botão abre o seu aplicativo de e-mail com a
-                                    mensagem pronta. Se nada acontecer, escreva para clat.suporte@gmail.com.</p>
-                            </div>
+        <section id="midia" class="campo campo--rosa">
+            <div class="container">
+                <h2 class="titulo-secao" data-i18n="midia_titulo">Na mídia</h2>
+                <ul class="noticias">
+                    <li class="noticia">
+                        <img src="images/educamais.jpeg" alt="" width="96" height="72" loading="lazy">
+                        <div>
+                            <a class="noticia__titulo" hreflang="pt-BR" data-i18n="midia_educamais"
+                                href="https://www.educamaisbrasil.com.br/educacao/noticias/pesquisadores-da-ufg-criam-tecnologia-que-ajuda-alfabetizacao-de-criancas"
+                                target="_blank" rel="noopener">Pesquisadores da UFG criam tecnologia que
+                                ajuda alfabetização de crianças</a>
+                            <p class="noticia__fonte">Educa Mais Brasil · 2022</p>
                         </div>
-                    </form>
+                    </li>
+                    <li class="noticia">
+                        <img src="images/mundoUfg.png" alt="" width="96" height="72" loading="lazy">
+                        <div>
+                            <a class="noticia__titulo" hreflang="pt-BR" data-i18n="midia_mundo"
+                                href="https://www.youtube.com/watch?v=6YPI_AGw2b8"
+                                target="_blank" rel="noopener">Entrevista com o Prof. Dr. Fabrizzio Soares e a
+                                estudante Jaline Mombach sobre o projeto CLAT</a>
+                            <p class="noticia__fonte" data-i18n="midia_mundo_fonte">Mundo UFG · vídeo</p>
+                        </div>
+                    </li>
+                    <li class="noticia">
+                        <img src="images/cnNoticias.png" alt="" width="96" height="72" loading="lazy">
+                        <div>
+                            <a class="noticia__titulo" hreflang="pt-BR" data-i18n="midia_cancao"
+                                href="https://noticias.cancaonova.com/brasil/pesquisadores-criam-programa-que-ajuda-na-alfabetizacao-de-criancas/"
+                                target="_blank" rel="noopener">Pesquisadores criam programa que ajuda na
+                                alfabetização de crianças</a>
+                            <p class="noticia__fonte">Canção Nova Notícias</p>
+                        </div>
+                    </li>
+                    <li class="noticia">
+                        <img src="images/noticia_inf.png" alt="" width="96" height="72" loading="lazy">
+                        <div>
+                            <a class="noticia__titulo" hreflang="pt-BR" data-i18n="midia_ufg"
+                                href="https://ufg.br/n/136840-app-criado-por-estudante-do-inf-e-premiado-no-web-media-2020"
+                                target="_blank" rel="noopener">App criado por estudante do INF é premiado no
+                                WebMedia 2020</a>
+                            <p class="noticia__fonte">UFG · 2020</p>
+                        </div>
+                    </li>
+                        <li class="noticia">
+                            <img src="images/capas_site_inf_.png" alt="" width="96" height="72" loading="lazy">
+                            <div>
+                                <a class="noticia__titulo" hreflang="pt-BR" data-i18n="midia_inf_premio"
+                                    href="https://inf.ufg.br/n/136746-projeto-de-doutorado-de-aluna-do-instituto-de-informatica-da-ufg-recebe-premio-lf-no-web-media-2020"
+                                    target="_blank" rel="noopener">Projeto de doutorado de aluna do Instituto de
+                                    Informática da UFG recebe prêmio LF no WebMedia 2020</a>
+                            <p class="noticia__fonte">INF-UFG · 2020</p>
+                            </div>
+                        </li>
+                        <li class="noticia">
+                            <img src="images/programa_cet.svg" alt="" width="96" height="72" loading="lazy">
+                            <div>
+                                <a class="noticia__titulo" hreflang="pt-BR" data-i18n="midia_radio"
+                                    href="https://radiogov.ebc.com.br/programas/ciencia-e-tecnologia/13-07-20-beatriz-evaristo-c-t-ferramenta-alfabetizacao.mp3"
+                                    target="_blank" rel="noopener">Pesquisadora da UFG cria ferramenta para avaliar
+                                    o desenvolvimento da escrita de alunos em alfabetização</a>
+                            <p class="noticia__fonte" data-i18n="midia_radio_fonte">Rádio Gov (EBC) · áudio · 2020</p>
+                            </div>
+                        </li>
+                        <li class="noticia">
+                            <img src="https://files.cercomp.ufg.br/weby/up/1218/o/20190215_141719_(1).jpg" alt=""
+                                width="96" height="72" loading="lazy">
+                            <div>
+                                <a class="noticia__titulo" hreflang="pt-BR" data-i18n="midia_inf_prototipo"
+                                    href="https://inf.ufg.br/n/127164-doutoranda-do-inf-ufg-cria-prototipo-para-auxiliar-na-alfabetizacao-de-criancas"
+                                    target="_blank" rel="noopener">Doutoranda do INF-UFG cria protótipo para
+                                    auxiliar na alfabetização de crianças</a>
+                            <p class="noticia__fonte">INF-UFG · 2019</p>
+                            </div>
+                        </li>
+                        <li class="noticia">
+                            <img src="https://files.cercomp.ufg.br/weby/up/243/o/Inf_UFG.png" alt="" width="96"
+                                height="72" loading="lazy">
+                            <div>
+                                <a class="noticia__titulo" hreflang="pt-BR" data-i18n="midia_jornal"
+                                    href="https://jornal.ufg.br/n/127223-pesquisa-da-ufg-cria-tecnologia-para-auxiliar-na-alfabetizacao-de-criancas"
+                                    target="_blank" rel="noopener">Pesquisa da UFG cria tecnologia para auxiliar
+                                    na alfabetização de crianças</a>
+                            <p class="noticia__fonte">Jornal UFG · 2019</p>
+                            </div>
+                        </li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="contato" class="campo campo--amarelo">
+            <div class="container">
+                <div class="peca peca--branca contato">
+                    <h2 class="titulo-secao" data-i18n="contato_titulo">Fale com a equipe</h2>
+                    <ul class="contatos">
+                        <li>
+                            <p class="contatos__papel" data-i18n="contato_suporte">Suporte</p>
+                            <a href="mailto:clat.suporte@gmail.com">clat.suporte@gmail.com</a>
+                        </li>
+                        <li>
+                            <p class="contatos__papel" data-i18n="contato_orientador">Prof. Fabrizzio Soares, orientador</p>
+                            <a href="mailto:fabrizzio@ufg.br">fabrizzio@ufg.br</a>
+                        </li>
+                    </ul>
                 </div>
             </div>
         </section>
 
     </main>
 
-    <footer class="font-small footer bg-light">
-        <div class="footer-copyright text-center py-3">© 2019–2026 PixelLab • CLAT
-            <br>
-            <a href="privacidade.html" hreflang="pt-BR" data-i18n="rodape_privacidade">Política de Privacidade</a> •
-            <a href="exclusao-de-dados.html" hreflang="pt-BR" data-i18n="rodape_exclusao">Excluir conta e dados</a> •
-            <a href="mailto:clat.suporte@gmail.com">clat.suporte@gmail.com</a>
-        </div>
+    <footer class="rodape">
+        <p class="rodape__autoria">© 2019–2026 PixelLab · CLAT</p>
+        <ul class="rodape__links">
+            <li><a href="privacidade.html" hreflang="pt-BR" data-i18n="rodape_privacidade">Política de Privacidade</a></li>
+            <li><a href="exclusao-de-dados.html" hreflang="pt-BR" data-i18n="rodape_exclusao">Excluir conta e dados</a></li>
+            <li><a href="mailto:clat.suporte@gmail.com">clat.suporte@gmail.com</a></li>
+        </ul>
     </footer>
 
     <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
@@ -550,6 +649,8 @@
         integrity="sha384-OgVRvuATP1z7JjHLkuOU7Xw704+h835Lr+6QL9UvYjZE3Ipu6Tp75j7Bh/kR0JKI"
         crossorigin="anonymous"></script>
     <script src="js/traducao.js"></script>
+    <script src="js/videos.js"></script>
+    <script src="js/movimento.js"></script>
 </body>
 
 </html>
