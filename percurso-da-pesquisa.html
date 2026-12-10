@@ -3,103 +3,16 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Como a pesquisa de doutorado na UFG deu origem ao CLAT e ao CLAT Pro, do primeiro protótipo à avaliação em três escolas.">
-    <title data-i18n="percurso_pagina">Percurso da pesquisa · CLAT</title>
-    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css"
-        integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">
-    <link rel="stylesheet" href="css/estilo.css">
-    <link rel="stylesheet" href="politica.css">
+    <title>Percurso da pesquisa · CLAT</title>
+    <meta name="robots" content="noindex">
+    <link rel="canonical" href="https://pixellab-ufg.github.io/clat/#percurso">
+    <meta http-equiv="refresh" content="0; url=index.html#percurso">
+    <script>
+        // The research path now lives in the homepage's "Pesquisa" section; keep old links working.
+        location.replace("index.html" + (location.hash === "#etica" ? "#etica" : "#percurso"));
+    </script>
 </head>
 <body>
-    <a class="pular" href="#conteudo" data-i18n="pular">Pular para o conteúdo</a>
-
-    <header>
-        <nav class="navbar navbar-light bg-light fixed-top" aria-label="Principal" data-i18n-aria="nav_principal">
-            <a class="navbar-brand pl-lg-5" href="index.html">
-                <img src="images/logoLetras.png" class="marca" width="158" height="48" alt="CLAT, página inicial"
-                    data-i18n-alt="logo_inicio">
-            </a>
-            <div class="idiomas border-0 m-0 p-0" role="group" aria-label="Idioma / Language">
-                <button type="button" class="btn idioma" data-lang="pt" aria-pressed="true" lang="pt-BR">
-                    <img src="images/pt-br.png" alt=""> pt-br
-                </button>
-                <button type="button" class="btn idioma" data-lang="en" aria-pressed="false" lang="en">
-                    <img src="images/en-us.png" alt=""> en
-                </button>
-            </div>
-        </nav>
-    </header>
-
-    <main id="conteudo" class="container documento" tabindex="-1">
-        <header class="documento-cabecalho border-bottom">
-            <h1 class="titulo" data-i18n="percurso_titulo">Percurso da pesquisa</h1>
-            <p data-i18n="percurso_linha_fina">Do ditado em papel aos aplicativos CLAT e CLAT Pro</p>
-        </header>
-
-        <p data-i18n="percurso_intro">Como avaliar a escrita inicial a distância e ainda observar o traçado e o modo
-            como a criança lê o que escreveu? Essa pergunta orientou a pesquisa de doutorado de Jaline Mombach, no
-            Instituto de Informática da Universidade Federal de Goiás (UFG), sob orientação de Fabrizzio Soares.</p>
-
-        <h2 id="etica" data-i18n="percurso_etica_titulo">Aprovação ética</h2>
-        <p data-i18n="percurso_etica">O Comitê de Ética em Pesquisa da UFG (CEP/UFG) aprovou a pesquisa pelo parecer
-            nº 3.914.923, registrado na Plataforma Brasil sob o CAAE 27555419.2.0000.5083. As professoras participantes
-            e os responsáveis legais pelas crianças assinaram os respectivos termos de consentimento.</p>
-
-        <h2 id="investigacao" data-i18n="percurso_investigacao_titulo">O que a avaliação em papel mostra</h2>
-        <p data-i18n="percurso_investigacao">Quando a criança lê apontando para o que escreveu, a professora consegue
-            observar como ela relaciona o que fala ao que registrou no papel. A pesquisa começou pelo estudo dessa
-            prática e pelo mapeamento das ferramentas digitais existentes. Com o fechamento das escolas em 2020, dois
-            questionários on-line ouviram 104 profissionais da alfabetização e 119 responsáveis por crianças de
-            4 a 7 anos.</p>
-        <figure class="my-4">
-            <a href="images/ditado-em-papel.webp">
-                <img class="img-fluid d-block" src="images/ditado-em-papel.webp" width="1277" height="378"
-                    alt="Abrir a ilustração da avaliação em papel em tamanho maior"
-                    data-i18n-alt="percurso_ilustracao_alt">
-            </a>
-            <figcaption class="small mt-2" data-i18n="percurso_ilustracao_legenda">A criança escreve a palavra,
-                lê apontando com o dedo e a professora marca no papel como a leitura aconteceu.</figcaption>
-        </figure>
-        <p><a href="index.html#pesquisa" data-i18n="percurso_questionarios">Ver os resultados dos questionários de 2020</a></p>
-
-        <h2 id="desenvolvimento" data-i18n="percurso_desenvolvimento_titulo">Do protótipo aos dois aplicativos</h2>
-        <p data-i18n="percurso_desenvolvimento_1">A pesquisa adotou a <span lang="en">Design Science Research</span>
-            para investigar o problema, desenvolver soluções e avaliá-las com os públicos envolvidos. No primeiro
-            protótipo, o tablet ditava palavras com voz sintetizada. O retorno das professoras mostrou a necessidade
-            de adaptar o conteúdo e as instruções às práticas de cada turma.</p>
-        <p data-i18n="percurso_desenvolvimento_2">No CLAT Pro, as professoras passaram a poder criar atividades com
-            suas próprias gravações e imagens. No CLAT, a criança escreve com o dedo ou com uma caneta de toque e
-            lê em voz alta. O aplicativo registra o traçado, a voz e os gestos da leitura para a professora analisar.</p>
-
-        <h2 id="avaliacao" data-i18n="percurso_avaliacao_titulo">Testes com crianças e avaliação nas escolas</h2>
-        <p data-i18n="percurso_avaliacao_1">No teste de conceito, oito crianças de 4 a 7 anos fizeram o mesmo ditado
-            em papel, no tablet com o dedo e no tablet com caneta de toque. A caneta foi a opção preferida nesse teste.
-            Nas escolas, algumas crianças alternaram entre a caneta e o dedo.</p>
-        <p data-i18n="percurso_avaliacao_2">A etapa nas escolas reuniu 92 crianças e seis professoras em sete turmas
-            de três instituições. As professoras prepararam as atividades e depois analisaram no aplicativo a escrita
-            e a leitura das crianças. Nas entrevistas, as seis afirmaram que conseguiram avaliar a escrita inicial
-            com os registros disponíveis.</p>
-
-        <h2 id="fontes" data-i18n="percurso_fontes_titulo">Tese e estudo de caso</h2>
-        <p data-i18n="percurso_defesa">A tese foi defendida em 21 de dezembro de 2022 na UFG. A seção 4.2 registra
-            a aprovação ética, e os capítulos 7 e 8 descrevem os testes com crianças e a avaliação nas escolas.</p>
-        <ul>
-            <li><a href="https://repositorio.bc.ufg.br/tede/items/a95acd0b-3a2b-434a-85d0-bef48d0669b3"
-                    hreflang="pt-BR" data-i18n="tese_link">Ler a tese no repositório da UFG</a></li>
-            <li><a href="https://jalinegm.github.io/projetos/clat/" hreflang="pt-BR"
-                    data-i18n="percurso_portfolio">Ver o estudo de caso completo no portfólio de Jaline Mombach</a></li>
-        </ul>
-    </main>
-
-    <footer class="font-small footer bg-light">
-        <div class="footer-copyright text-center py-3">© 2019–2026 PixelLab • CLAT
-            <br>
-            <a href="index.html" data-i18n="percurso_inicio">Página inicial</a> •
-            <a href="privacidade.html" hreflang="pt-BR" data-i18n="rodape_privacidade">Política de Privacidade</a> •
-            <a href="exclusao-de-dados.html" hreflang="pt-BR" data-i18n="rodape_exclusao">Excluir conta e dados</a>
-        </div>
-    </footer>
-    <script src="js/traducao.js"></script>
+    <p>O percurso da pesquisa agora fica na página inicial: <a href="index.html#percurso">abrir o percurso da pesquisa</a>.</p>
 </body>
 </html>

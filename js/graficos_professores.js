@@ -36,7 +36,7 @@ var genero = new Chart(ctx, {
       labels: {
         fontColor: '#333333',
         fontSize: 25,
-        fontFamily: 'Roboto',
+        fontFamily: 'Nunito',
       },
       position: 'right',
     },
@@ -132,7 +132,7 @@ var chart = new Chart(ctx, {
       labels: {
         fontColor: '#333333',
         fontSize: 25,
-        fontFamily: 'Roboto',
+        fontFamily: 'Nunito',
       },
     },
 
@@ -157,7 +157,7 @@ var chart = new Chart(ctx, {
         ticks: {
           fontSize: flag ? 14 : 20,
           fontColor: '#333333',
-          fontFamily: 'Roboto',
+          fontFamily: 'Nunito',
           padding: 12,
           beginAtZero: true,
         }
@@ -274,7 +274,7 @@ var anoEscolar = new Chart(ctx, {
         ticks: {
           fontSize: flag || window.screen.width < 800 ? 14 : 20,
           fontColor: '#333333',
-          fontFamily: 'Roboto',
+          fontFamily: 'Nunito',
           padding:12,
         }
       }]
@@ -386,7 +386,7 @@ var tempoAtuacao = new Chart(ctx, {
         ticks: {
           fontSize: flag || window.screen.width < 800 ? 14 : 20,
           fontColor: '#333333',
-          fontFamily: 'Roboto',
+          fontFamily: 'Nunito',
           padding: 12,
         }
       }]
@@ -485,7 +485,7 @@ var ditados = new Chart(ctx, {
       labels: {
         fontColor: '#333333',
         fontSize: 25,
-        fontFamily: 'Roboto',
+        fontFamily: 'Nunito',
       },
       position: 'right',
     },
@@ -590,7 +590,7 @@ var individual = new Chart(ctx, {
       labels: {
         fontColor: '#333333',
         fontSize: 25,
-        fontFamily: 'Roboto',
+        fontFamily: 'Nunito',
       },
     },
     scales: {
@@ -610,7 +610,7 @@ var individual = new Chart(ctx, {
         ticks: {
           fontSize: flag ? 13 : 20,
           fontColor: '#333333',
-          fontFamily: 'Roboto',
+          fontFamily: 'Nunito',
           padding: 12,
         }
       }]
@@ -712,7 +712,7 @@ var tempoIndividual = new Chart(ctx, {
       labels: {
         fontColor: '#333333',
         fontSize: 25,
-        fontFamily: 'Roboto',
+        fontFamily: 'Nunito',
       },
     },
     scales: {
@@ -732,7 +732,7 @@ var tempoIndividual = new Chart(ctx, {
         ticks: {
           fontSize: flag ? 14 : 20,
           fontColor: '#333333',
-          fontFamily: 'Roboto',
+          fontFamily: 'Nunito',
           padding: 12,
         }
       }]
@@ -832,7 +832,7 @@ var desafiosIndividual = new Chart(ctx, {
       labels: {
         fontColor: '#333333',
         fontSize: 25,
-        fontFamily: 'Roboto',
+        fontFamily: 'Nunito',
       },
     },
     scales: {
@@ -852,7 +852,7 @@ var desafiosIndividual = new Chart(ctx, {
         ticks: {
           fontSize: flag || window.screen.width < 800 ? 14 : 20,
           fontColor: '#333333',
-          fontFamily: 'Roboto',
+          fontFamily: 'Nunito',
           padding: 12,
         }
       }]
@@ -1006,7 +1006,7 @@ anychart.onDocumentReady(function () {
   */
   
         .normal({
-          fontFamily: 'Roboto',
+          fontFamily: 'Nunito',
           fill: '#1b8406'
         })
         // set settings for hovered state
@@ -1078,7 +1078,7 @@ anychart.onDocumentReady(function () {
 
 
      .normal({
-       fontFamily: 'Roboto',
+       fontFamily: 'Nunito',
        fill: '#e0004f'
      })
      // set settings for hovered state
@@ -1124,7 +1124,7 @@ var erro = new Chart(ctx, {
       labels: {
         fontColor: '#333333',
         fontSize: 25,
-        fontFamily: 'Roboto',
+        fontFamily: 'Nunito',
       },
     },
     scales: {
@@ -1144,7 +1144,7 @@ var erro = new Chart(ctx, {
         ticks: {
           fontSize: flag || window.screen.width < 800 ? 14 : 20,
           fontColor: '#333333',
-          fontFamily: 'Roboto',
+          fontFamily: 'Nunito',
           padding: 12,
         }
       }]
@@ -1240,7 +1240,7 @@ var manutencaoAtiv = new Chart(ctx, {
       labels: {
         fontColor: '#333333',
         fontSize: 25,
-        fontFamily: 'Roboto',
+        fontFamily: 'Nunito',
       },
       position: 'right',
     },
@@ -1383,7 +1383,7 @@ anychart.onDocumentReady(function () {
 
 
      .normal({
-       fontFamily: 'Roboto',
+       fontFamily: 'Nunito',
        fill: '#107abc'
      })
      // set settings for hovered state

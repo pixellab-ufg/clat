@@ -10,67 +10,75 @@
   "use strict";
 
   var en = {
-    pagina_titulo: "CLAT · Assessing children's early writing",
+    pagina_titulo: "CLAT",
     pular: "Skip to content",
     nav_principal: "Main navigation",
     abrir_menu: "Open menu",
     logo_inicio: "CLAT home",
-    nav_apps: "Apps",
-    nav_sobre: "About",
     nav_equipe: "Team",
-    nav_pesquisa: "2020 surveys",
+    nav_pesquisa: "Research",
     nav_publicacoes: "Publications",
     nav_contato: "Contact",
 
-    alt_abertura: "A child writing on a tablet",
+    nav_para_quem: "Who it's for",
+    nav_como: "How it works",
+    inicio_responsavel: 'Parent or guardian? Your child uses <a href="#responsavel">CLAT</a>, with you.',
+    inicio_publica: "A free solution, the result of research at a public university.",
+    inicio_ufg: "The apps are free for Android phones and tablets.",
+
+    paraquem_titulo: "Who it's for",
+    paraquem_intro: "Two apps that work together: the teacher creates the activity in CLAT Pro, and the child does it in CLAT, with a parent or guardian.",
+    prof_titulo: "For teachers",
+    prof_1: "Sign in with your Google account and add each child with a parent's or guardian's email.",
+    prof_2: "Create the activity: a dictation with your own voice and pictures, or a themed writing task. Choose the children and the date.",
+    prof_3: "See the results: the handwriting strokes, the reading audio and a PDF report.",
+    resp_titulo: "For parents and guardians",
+    resp_1: "Sign in with the Google account for the email the teacher registered, and give your consent.",
+    resp_2: "Your child hears the teacher's voice and writes with a finger or a stylus.",
+    resp_3: "Your child reads aloud while touching the writing. The result goes to the teacher.",
+
+    como_titulo: "From paper to screen",
+    como_intro: "This is how teachers assess writing on paper. CLAT does the same on tablets and phones, and keeps every part.",
+    fala_1: "— How do you think we spell PATO (duck)?",
+    fala_2: "— Now read it, touching the paper with your finger.",
+    fala_3: "— Great! I drew little waves to show how you read it.",
+    alt_cena_1: "The teacher talks to the boy, who is writing on paper.",
+    alt_cena_2: "The child's hand points to the word PATO on the sheet while reading it: pa, tu.",
+    alt_cena_3: "The teacher draws little waves under PA and TO.",
+    registro_1: "CLAT keeps the strokes",
+    registro_2: "and the reading, with voice and touch",
+    registro_3: "The teacher reviews it in CLAT Pro",
+
+    ler_mais: "Read more",
+    percurso_resumo_1: "The research started from paper-based assessment and, in 2020, surveyed 104 literacy professionals and 119 parents and guardians.",
+    percurso_resumo_2: "From a first prototype with a synthetic voice to two apps: CLAT Pro, with the teacher's own voice and pictures, and CLAT, for the child.",
+    percurso_resumo_3: "92 children and six teachers, in seven classes at three schools, used the apps. All six teachers were able to assess early writing.",
+    percurso_resumo_4: "The dissertation was defended at UFG in December 2022.",
+
+    alt_abertura: "A smiling teacher talks to a boy who is writing on a sheet of paper.",
     titulo: "Assessing children's early writing",
-    intro:
-      "CLAT brings traditional pencil-and-paper writing assessments to tablets and phones. Children write with a finger, and teachers can review their writing strokes and receive a report. CLAT grew out of research at PixelLab, part of the Institute of Informatics at the Federal University of Goiás in Brazil.",
+    intro: "The child writes and reads aloud. <br class='d-none d-lg-inline'>The teacher observes signs beyond the stroke.",
     publico_pro: "For teachers and literacy professionals",
-    publico_clat: "For children, with a parent or guardian",
-    badge_play:
-      "https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png",
+    badge_disponivel: "Get it on",
     badge_pro: "Get CLAT Pro on Google Play",
     badge_clat: "Get CLAT on Google Play",
 
-    apps_titulo: "Two apps, one system",
-    apps_pro:
-      "Teachers and other literacy professionals can register children, create dictation and writing activities with their own recordings and images, and review each child's results.",
-    apps_clat:
-      "Children use CLAT with a parent or guardian, who signs in with a Google account and gives consent before they can use the app. Children write with a finger or stylus and read aloud what they wrote.",
-    apps_nota:
-      'CLAT is a nonprofit project, and neither app contains ads. See how we handle data in the <a href="privacidade.html" hreflang="pt-BR">Privacy Policy</a> (in Portuguese).',
+    inicio_comece: "Start with CLAT Pro",
+    apps_video_legenda: "Introduction to CLAT Pro",
+    selo_anuncios: "No ads",
+    selo_lucro: "Nonprofit",
+    selo_etica: "Research approved by the UFG Ethics Committee",
+    selo_privacidade: "Privacy Policy (in Portuguese)",
     apps_video_titulo: "Introduction to CLAT Pro (video)",
 
-    sobre_titulo: "About",
+    sobre_titulo: "About the project",
     sobre_1:
-      "The Children Literacy Aid Tools (CLAT) project explores how technology can support early literacy, with a focus on assessing children's writing.",
-    sobre_2:
-      "Brazil launched the National Pact for Literacy at the Right Age (PNAIC) in 2012. As part of the program, some municipal education departments monitored children's writing through regular assessments. Every two months, teachers assessed children one at a time. Many teachers faced the following challenges:",
-    sobre_li1: "assessing children in classes of 20 or more;",
-    sobre_li2:
-      "finding another staff member to supervise the rest of the class during individual assessments;",
-    sobre_li3: "organizing children's records by hand;",
-    sobre_li4:
-      "sharing results with other professionals who work with children at this stage, such as psychologists, speech-language pathologists, and educational psychologists.",
-    sobre_3:
-      "Writing assessments remain part of everyday classroom practice in early literacy after the end of PNAIC.",
-    proposta_titulo: "Our proposal",
-    proposta_1:
-      "We designed CLAT so educators can administer traditional writing assessments digitally. Educators create early writing activities with their own recordings and images, and the app captures each child's handwriting. Depending on the device, children write with a finger or stylus on a graphics tablet, tablet, or phone.",
-    proposta_2:
-      "CLAT also records the child's gestures as they read aloud what they wrote. These gestures give educators additional clues for the assessment. At the end of the activity, the app generates a report similar to those used in pencil-and-paper assessments.",
-    proposta_video_titulo: "How CLAT works (video)",
-    tese_titulo: "PhD dissertation",
-    tese_texto:
-      "CLAT grew out of Jaline Mombach's doctoral research in computer science. She defended her dissertation in December 2022 at the Federal University of Goiás.",
-    tese_etica: "The Research Ethics Committee of the Federal University of Goiás approved the study.",
-    tese_percurso: "Explore how the research shaped CLAT",
+      "The Children Literacy Aid Tools (CLAT) project uses technology to support early literacy, especially the assessment of children's writing.",
+    proposta_video_titulo: "Introduction to the CLAT project (video)",
+    proposta_video_legenda: "Introduction to the CLAT project",
     tese_link: "Read the dissertation in the UFG repository (in Portuguese)",
 
-    percurso_pagina: "How CLAT was developed · CLAT",
-    percurso_titulo: "How CLAT was developed",
-    percurso_linha_fina: "From pencil-and-paper dictation to the CLAT and CLAT Pro apps",
+    percurso_titulo: "How the research unfolded",
     percurso_intro:
       "How can teachers assess early writing remotely and still observe children's handwriting and how they read back what they wrote? This question guided Jaline Mombach's doctoral research at the Institute of Informatics of the Federal University of Goiás (UFG), under the supervision of Fabrizzio Soares.",
     percurso_etica_titulo: "Research ethics approval",
@@ -79,10 +87,9 @@
     percurso_investigacao_titulo: "What pencil-and-paper assessments reveal",
     percurso_investigacao:
       "When children point to what they wrote as they read it aloud, teachers can see how they connect spoken sounds to their writing. The research began by examining this practice and mapping existing digital tools. After schools closed in 2020, two online surveys gathered responses from 104 literacy professionals and 119 parents and guardians of children ages 4 to 7.",
-    percurso_ilustracao_alt: "Open a larger illustration of the pencil-and-paper assessment",
-    percurso_ilustracao_legenda:
-      "The child writes a word and points to it while reading it aloud. The teacher marks the paper to show how the child read it.",
-    percurso_questionarios: "See the results of the 2020 surveys (in Portuguese)",
+    sobre_contexto: "The idea came from the classroom. Under PNAIC, a Brazilian federal literacy program created in 2012, some municipal school systems assessed children's writing every two months. Teachers assessed one child at a time and kept every record by hand.",
+    etica_conferir:
+      'To verify, look up the CAAE on <a href="https://plataformabrasil.saude.gov.br/" target="_blank" rel="noopener" hreflang="pt-BR">Plataforma Brasil</a> (in Portuguese) or see section 4.2 of the dissertation. Data from people who use the apps today is handled under the <a href="privacidade.html" hreflang="pt-BR">Privacy Policy</a> (in Portuguese).',
     percurso_desenvolvimento_titulo: "From one prototype to two apps",
     percurso_desenvolvimento_1:
       "The study used Design Science Research to investigate the problem, build prototypes, and evaluate them with users. In the first prototype, the tablet dictated words using a synthesized voice. Teacher feedback showed that educators needed to adapt the content and instructions to their classroom practices.",
@@ -97,23 +104,20 @@
     percurso_defesa:
       "The dissertation was defended at UFG on December 21, 2022. Section 4.2 documents the ethics approval. Chapters 7 and 8 describe the tests with children and the school evaluation.",
     percurso_portfolio: "Read the full case study in Jaline Mombach's portfolio (in Portuguese)",
-    percurso_inicio: "Home",
 
     equipe_titulo: "Team",
     papel_orientador: "Advisor",
     papel_discente: "Student",
     papel_colaboradora: "Faculty collaborator",
-    papel_egressa: "Alumna",
+    papel_egressa: "PhD alumna",
     apoio_titulo: "Project supporters",
 
-    pesquisa_titulo: "2020 surveys",
-    pesquisa_1:
-      "From April to June 2020, we conducted two online surveys. One asked parents and guardians of children ages 4 to 7 about remote learning during the COVID-19 pandemic. The other asked literacy professionals how they conduct writing activities and assess children's writing.",
     confira: "Survey summaries (in Portuguese)",
     pesquisa_link_prof: "Survey of literacy professionals",
     pesquisa_link_pais: "Survey of parents and guardians",
 
     publicacoes_titulo: "Publications",
+    publicacoes_mais: "Show the other 5 publications",
     premio_titulo: "Award",
     premio_texto:
       "Winner of the fifth Luiz Fernando Computing Award, presented by the Brazilian Computer Society's Special Committee on Multimedia and Web Systems (CE-WebMedia)",
@@ -139,12 +143,9 @@
     midia_inf_prototipo: "UFG Institute of Informatics PhD student builds a prototype to support early literacy",
     midia_jornal: "UFG research leads to technology that supports children's literacy",
 
-    contato_titulo: "Send us a message",
-    campo_email: "Your email",
-    campo_mensagem: "Message",
-    enviar: "Open email app",
-    enviar_ajuda:
-      "This opens a draft in your email app. You can also write to clat.suporte@gmail.com.",
+    contato_titulo: "Contact the team",
+    contato_suporte: "Support",
+    contato_orientador: "Prof. Fabrizzio Soares, advisor",
 
     rodape_privacidade: "Privacy Policy",
     rodape_exclusao: "Delete your account and data",

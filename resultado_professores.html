@@ -24,7 +24,9 @@
     <!--css-->
     <link rel="stylesheet" href="css/estilo_resultados.css">
     <link rel="stylesheet" href="css/estilo_resultados_profe.css">
-    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="preload" href="fonts/grandstander-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/paginas.css">
 
 
     <!--Javascript Chart.js-->
@@ -53,34 +55,31 @@
     <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
     <header>
-        <nav class="navbar navbar-light bg-light fixed-top" aria-label="Principal">
-            <a class="navbar-brand pl-lg-5" href="index.html">
-                <img src="images/logoLetras.png" class="marca" width="158" height="48" alt="CLAT, página inicial">
-            </a>
-            <a class="voltar-topo btn btn-success" href="index.html#pesquisa">Voltar</a>
-        </nav>
-    </header>
+  <nav class="menu-interno fixed-top" aria-label="Principal">
+    <a class="menu-interno__marca" href="index.html">
+      <img src="images/logoLetras.png" width="158" height="48" alt="CLAT, página inicial">
+    </a>
+    <a class="menu-interno__voltar" href="index.html#pesquisa">Voltar para a pesquisa</a>
+  </nav>
+</header>
 
     <main id="conteudo" tabindex="-1">
 
-
-    <div class="container">
-
-        <div class="row">
-            <div class="col">
-
-                <h1 class="text-center ">Pesquisa com profissionais </h1>
-                <p class="texto-explicativo"> No período de <strong>abril a junho</strong> de 2020, realizamos uma
+    <header class="capa capa--branca">
+        <div class="container capa__conteudo">
+            <h1>Pesquisa com profissionais</h1>
+            <p class="texto-explicativo"> No período de <strong>abril a junho</strong> de 2020, realizamos uma
                     pesquisa on-line com
                     profissionais que atuam com crianças de 4 a 7 anos de idade.
                     O objetivo foi entender como ocorre as atividades de escrita infantil e, principalmente, como é
                     feita a avaliação da escrita infantil.
                     Recebemos a contribuição de 104 pessoas. Nessa página, resumimos os dados coletados. </p>
-            </div>
-
         </div>
+    </header>
 
-        <hr class="linha lazul">
+    <div class="folha">
+    <div class="container">
+
 
 
         <div class="row espaco">
@@ -470,16 +469,18 @@
 
     </div>
         <p class="container"><a class="voltar" href="index.html#pesquisa">Voltar à página inicial</a></p>
+    </div>
     </main>
 
-    <footer class="font-small footer bg-light">
-        <div class="footer-copyright text-center py-3">© 2019–2026 PixelLab • CLAT
-            <br>
-            <a href="privacidade.html">Política de Privacidade</a> •
-            <a href="exclusao-de-dados.html">Excluir conta e dados</a> •
-            <a href="mailto:clat.suporte@gmail.com">clat.suporte@gmail.com</a>
-        </div>
-    </footer>
+    <footer class="rodape">
+  <p>© 2019–2026 PixelLab · CLAT · Instituto de Informática · Universidade Federal de Goiás</p>
+  <ul class="rodape__links">
+    <li><a href="index.html">Página inicial</a></li>
+    <li><a href="privacidade.html">Política de Privacidade</a></li>
+    <li><a href="exclusao-de-dados.html">Excluir conta e dados</a></li>
+    <li><a href="mailto:clat.suporte@gmail.com">clat.suporte@gmail.com</a></li>
+  </ul>
+</footer>
 
     <script src="https://unpkg.com/popper.js@1"></script>
     <script src="https://unpkg.com/tippy.js@5"></script>
