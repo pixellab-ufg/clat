@@ -8,30 +8,35 @@
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css"
   integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">
-<link rel="stylesheet" href="css/estilo.css">
-<link rel="stylesheet" href="politica.css">
+<link rel="preload" href="fonts/grandstander-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/paginas.css">
 </head>
 <body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
 <header>
-  <nav class="navbar navbar-light bg-light fixed-top" aria-label="Principal">
-    <a class="navbar-brand pl-lg-5" href="index.html">
-      <img src="images/logoLetras.png" class="marca" width="158" height="48" alt="CLAT, página inicial">
+  <nav class="menu-interno fixed-top" aria-label="Principal">
+    <a class="menu-interno__marca" href="index.html">
+      <img src="images/logoLetras.png" width="158" height="48" alt="CLAT, página inicial">
     </a>
-    <a class="voltar-topo btn fundo__azul" href="index.html">Página inicial</a>
+    <a class="menu-interno__voltar" href="index.html">Página inicial</a>
   </nav>
 </header>
 
-<main id="conteudo" class="container documento" tabindex="-1">
-<header class="documento-cabecalho border-bottom">
+<main id="conteudo" tabindex="-1">
+<header class="capa capa--azul">
+  <div class="container capa__conteudo capa__conteudo--estreito">
   <h1 class="titulo">Política de Privacidade dos aplicativos CLAT e CLAT Pro</h1>
   <p>Vigente desde <time datetime="2026-12-09">9 de dezembro de 2026</time></p>
+  </div>
 </header>
+<div class="folha">
+<div class="container documento">
 
 <p>Esta política de privacidade explica como os aplicativos <strong>CLAT</strong> (pacote <code>com.clat</code>) e <strong>CLAT Pro</strong> (pacote <code>com.clatpro</code>) coletam, usam, guardam, compartilham e excluem dados pessoais. Os dois aplicativos formam um único sistema, o <em lang="en">Children Literacy Aid Tool</em>, e usam a mesma base de dados. Por isso, esta política vale para os dois.</p>
 
-<div class="documento-resumo bg-light border rounded">
+<div class="documento-resumo">
   <h2>Resumo</h2>
   <ul>
     <li>Coletamos somente os dados necessários para a professora acompanhar a escrita da criança.</li>
@@ -107,7 +112,7 @@
 <h2 id="permissoes">4. Permissões do aparelho</h2>
 <div class="table-scroll">
 <table class="table table-bordered">
-  <thead class="bg-light"><tr><th scope="col">Permissão</th><th scope="col">Para que usamos</th></tr></thead>
+  <thead><tr><th scope="col">Permissão</th><th scope="col">Para que usamos</th></tr></thead>
   <tbody>
     <tr><td>Microfone</td><td>Gravar a leitura da criança e as instruções do profissional. Só grava durante as atividades.</td></tr>
     <tr><td>Câmera</td><td>Tirar a foto opcional da criança e imagens para as atividades.</td></tr>
@@ -179,13 +184,18 @@
 <h2 id="mudancas">11. Mudanças nesta política</h2>
 <p>Se esta política mudar, publicamos a nova versão nesta mesma página, com a nova data de vigência. Se a mudança afetar o uso de dados de crianças, pedimos um novo consentimento ao responsável no aplicativo.</p>
 
+</div>
+</div>
 </main>
 
-<footer class="footer bg-light">
-  <div class="container text-center py-3">
-    <p class="mb-1">CLAT e CLAT Pro · PixelLab UFG · Instituto de Informática · Universidade Federal de Goiás</p>
-    <p class="mb-0"><a href="index.html">Página inicial</a> · <a href="exclusao-de-dados.html">Excluir conta e dados</a></p>
-  </div>
+<footer class="rodape">
+  <p>© 2019–2026 PixelLab · CLAT · Instituto de Informática · Universidade Federal de Goiás</p>
+  <ul class="rodape__links">
+    <li><a href="index.html">Página inicial</a></li>
+    <li><a href="privacidade.html">Política de Privacidade</a></li>
+    <li><a href="exclusao-de-dados.html">Excluir conta e dados</a></li>
+    <li><a href="mailto:clat.suporte@gmail.com">clat.suporte@gmail.com</a></li>
+  </ul>
 </footer>
 </body>
 </html>

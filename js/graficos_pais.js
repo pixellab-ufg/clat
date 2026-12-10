@@ -35,7 +35,7 @@ var tipoEscola = new Chart(ctx, {
       labels: {
         fontColor: '#333333',
         fontSize: 25,
-        fontFamily: 'Roboto',
+        fontFamily: 'Nunito',
       },
       position: 'right',
     },
@@ -142,7 +142,7 @@ var anoEscolar = new Chart(ctx, {
         ticks: {
           fontSize: 20,
           fontColor: '#333333',
-          fontFamily: 'Roboto',
+          fontFamily: 'Nunito',
         }
       }]
     },
@@ -239,7 +239,7 @@ var manteve = new Chart(ctx, {
       labels: {
         fontColor: '#333333',
         fontSize: 25,
-        fontFamily: 'Roboto',
+        fontFamily: 'Nunito',
       },
       position: 'right',
     },
@@ -340,7 +340,7 @@ var manteveP = new Chart(ctx, {
       labels: {
         fontColor: '#333333',
         fontSize: 25,
-        fontFamily: 'Roboto',
+        fontFamily: 'Nunito',
       },
       position: 'right',
     },
@@ -441,7 +441,7 @@ var mantevePri = new Chart(ctx, {
       labels: {
         fontColor: '#333333',
         fontSize: 25,
-        fontFamily: 'Roboto',
+        fontFamily: 'Nunito',
       },
       position: 'right',
     },
@@ -547,7 +547,7 @@ var recursos = new Chart(ctx, {
       labels: {
         fontColor: '#333333',
         fontSize: 25,
-        fontFamily: 'Roboto',
+        fontFamily: 'Nunito',
       },
     },
     scales: {
@@ -567,7 +567,7 @@ var recursos = new Chart(ctx, {
         ticks: {
           fontSize: flag ? 13 : 20,
           fontColor: '#333333',
-          fontFamily: 'Roboto',
+          fontFamily: 'Nunito',
           padding: 12,
         }
       }]
@@ -669,7 +669,7 @@ var conteudos = new Chart(ctx, {
       labels: {
         fontColor: '#333333',
         fontSize: 25,
-        fontFamily: 'Roboto',
+        fontFamily: 'Nunito',
       },
     },
     scales: {
@@ -689,7 +689,7 @@ var conteudos = new Chart(ctx, {
         ticks: {
           fontSize: flag ? 14 : 20,
           fontColor: '#333333',
-          fontFamily: 'Roboto',
+          fontFamily: 'Nunito',
           padding: 12,
         }
       }]
@@ -787,7 +787,7 @@ var avaliacao = new Chart(ctx, {
       labels: {
         fontColor: '#333333',
         fontSize: 15,
-        fontFamily: 'Roboto',
+        fontFamily: 'Nunito',
       },
       position: 'bottom',
     },
@@ -882,7 +882,7 @@ var dificuldades = new Chart(ctx, {
       labels: {
         fontColor: '#333333',
         fontSize: 25,
-        fontFamily: 'Roboto',
+        fontFamily: 'Nunito',
       },
     },
     scales: {
@@ -902,7 +902,7 @@ var dificuldades = new Chart(ctx, {
         ticks: {
           fontSize: flag || window.screen.width < 800 ? 14 : 20,
           fontColor: '#333333',
-          fontFamily: 'Roboto',
+          fontFamily: 'Nunito',
           padding: 12,
         }
       }]
